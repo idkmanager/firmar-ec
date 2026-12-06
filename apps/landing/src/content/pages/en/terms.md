@@ -1,20 +1,21 @@
 ---
 title: "Terms and Conditions"
-description: "Terms and conditions of use for the firmar.ec service. Version 1.0."
+description: "Terms and conditions of use for the firmar.ec service. Version 1.1."
 lang: en
 datePublished: "2026-05-08"
+dateModified: "2026-12-06"
 h1: "Terms and Conditions"
 breadcrumbs:
   - { name: "Terms and Conditions", url: "https://firmar.ec/en/terms/" }
 ---
 
-**Version 1.0** · Effective 2026-05-08
+**Version 1.1** · Effective 2026-05-08 · Last updated 2026-12-06
 
 By using firmar.ec you accept these terms. If you disagree, please do not use the service.
 
 ## 1. Nature of the service
 
-firmar.ec is a **free, open-source tool** operated by IDK Manager as a contribution to Ecuador's digital ecosystem. **It is not a commercial service**: there is no premium plan, we receive no payments, and we do not collect personal data on our servers.
+firmar.ec is a **free, open-source tool** operated by IDK Manager as a contribution to Ecuador's digital ecosystem. **It is not a commercial service**: there is no premium plan, we receive no payments, and we do not collect personal data on our servers. The informational site uses Microsoft Clarity (and we may use Google Analytics) to measure how it is browsed, with first-party cookies; the signing tool does not load them. Details and how to object in the [Privacy Notice](/en/privacy/).
 
 Cryptographic processing (signing and verification) occurs **entirely in your browser**. We do not act as custodians of your certificate or your documents.
 

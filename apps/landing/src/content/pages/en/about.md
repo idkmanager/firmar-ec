@@ -2,7 +2,7 @@
 title: "About firmar.ec"
 description: "Why firmar.ec exists, who is behind it, and why it is free and open-source. A project by IDK Manager."
 lang: en
-dateModified: "2026-09-18"
+dateModified: "2026-12-06"
 datePublished: "2026-05-08"
 h1: "About firmar.ec"
 breadcrumbs:
@@ -13,13 +13,13 @@ breadcrumbs:
 
 We want to make certificate-based PDF signing and review accessible from a browser without sending the private key to the service. Tools have different requirements and trust models; our approach is to make ours explicit and inspectable.
 
-firmar.ec solves this with **a public, free, registration-free, tracking-free PWA where your private key never leaves the browser**.
+firmar.ec solves this with **a public, free, registration-free PWA where the signing tool does not track you and your private key never leaves the browser**.
 
 ## Who is behind it
 
 firmar.ec is a **non-profit open-source project** by **[IDK Manager](https://idkmanager.com)**, a software and technical services workshop in Quito, Ecuador. We build and operate this tool as a contribution to Ecuador's digital ecosystem.
 
-We charge nothing for the service. There is no premium plan. No subscription. No advertising. No telemetry.
+We charge nothing for the service. There is no premium plan. No subscription. No advertising. The signing tool sends no telemetry; the informational site measures visits with Microsoft Clarity (see the [Privacy Notice](/en/privacy/)).
 
 The cost of maintenance (domain, hosting, certificates, code upkeep) is borne by IDK Manager. The guiding philosophy: **a critical digital sovereignty tool should not be profit-driven**.
 

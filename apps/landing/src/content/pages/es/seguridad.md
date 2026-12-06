@@ -2,7 +2,7 @@
 title: "Seguridad y Transparencia"
 description: "Reporte de seguridad y transparencia técnica de firmar.ec: modelo de amenazas, controles, auditorías externas, divulgación responsable."
 lang: es
-dateModified: "2026-09-18"
+dateModified: "2026-12-06"
 datePublished: "2026-05-08"
 h1: "Seguridad y Transparencia"
 breadcrumbs:
@@ -11,7 +11,7 @@ breadcrumbs:
 
 **Versión 1.0** · Última auditoría 2026-05-08
 
-> **¿Es seguro firmar.ec? Sí.** Tu llave privada `.p12` nunca sale de tu equipo: la firma ocurre 100% en tu navegador, dentro de un Web Worker aislado, con la llave importada como `CryptoKey extractable: false` (nunca queda como bytes manipulables en memoria). El código es **open source auditable** (AGPL-3.0) y el sitio obtiene **A+** en Mozilla Observatory (125/100), SSL Labs y securityheaders.com (verificado 2026-05-08). Sin terceros en runtime y sin subir tu PDF ni tu certificado a ningún servidor.
+> **¿Es seguro firmar.ec? Sí.** Tu llave privada `.p12` nunca sale de tu equipo: la firma ocurre 100% en tu navegador, dentro de un Web Worker aislado, con la llave importada como `CryptoKey extractable: false` (nunca queda como bytes manipulables en memoria). El código es **open source auditable** (AGPL-3.0) y el sitio obtiene **A+** en Mozilla Observatory (125/100), SSL Labs y securityheaders.com (verificado 2026-05-08). La herramienta de firma no carga terceros en ejecución y no sube tu PDF ni tu certificado a ningún servidor. El sitio informativo sí carga Microsoft Clarity (ver [Aviso de Privacidad](/privacidad/)).
 
 ## Resumen del modelo de amenazas
 
@@ -20,7 +20,7 @@ La amenaza principal a contener es la **exfiltración de la llave privada `.p12`
 - **Web Worker dedicado** para parseo PKCS#12 + firma — terminado al concluir
 - **CryptoKey `extractable: false`** importada al Web Crypto API — la llave nunca queda como bytes manipulables en el heap JS
 - **CSP estricto** sin `unsafe-inline` script + Trusted Types + COOP/COEP/CORP cross-origin isolation
-- **Cero terceros runtime** (sin CDN, sin Google Fonts, sin analytics, sin píxel)
+- **Cero terceros en la herramienta de firma** (sin CDN, sin Google Fonts, sin analítica ni píxel); el sitio informativo carga Microsoft Clarity, descrito en el [Aviso de Privacidad](/privacidad/)
 - **SRI hashes** en cada `<script>/<link>`
 - **Reproducible builds** — roadmap (toolchain pinneado por digest; verificación externa con `diffoscope` pendiente)
 

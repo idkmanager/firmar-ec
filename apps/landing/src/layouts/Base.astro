@@ -17,6 +17,7 @@ interface Props {
   jsonld?: object[];
   routeKey?: string;
   noindex?: boolean;
+  clarity?: boolean;
 }
 
 const {
@@ -28,6 +29,7 @@ const {
   jsonld = [],
   routeKey,
   noindex,
+  clarity,
 } = Astro.props;
 const lang: Lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
@@ -67,6 +69,7 @@ if (routeKey) {
       {...(ogImage !== undefined && { ogImage })}
       {...(ogType !== undefined && { ogType })}
       {...(noindex !== undefined && { noindex })}
+      {...(clarity !== undefined && { clarity })}
     />
     <script is:inline>
       // Default LIGHT, but follow the device when the user has not chosen.

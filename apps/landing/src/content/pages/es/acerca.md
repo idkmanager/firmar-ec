@@ -2,7 +2,7 @@
 title: "Acerca de firmar.ec"
 description: "Por qué existe firmar.ec, quién está detrás, y por qué es gratis y open-source. Un proyecto de IDK Manager."
 lang: es
-dateModified: "2026-09-18"
+dateModified: "2026-12-06"
 datePublished: "2026-05-08"
 h1: "Acerca de firmar.ec"
 breadcrumbs:
@@ -13,13 +13,13 @@ breadcrumbs:
 
 Queremos facilitar la firma y revisión de documentos PDF con certificado electrónico desde un navegador, sin que el usuario tenga que enviar su llave privada al servicio. Cada herramienta tiene requisitos y modelos de confianza distintos; nuestra propuesta es hacer explícito el nuestro y permitir su inspección.
 
-firmar.ec resuelve eso con **una PWA pública, gratuita, sin registro, sin tracking, donde tu llave privada nunca sale del navegador**.
+firmar.ec resuelve eso con **una PWA pública, gratuita, sin registro, donde la herramienta de firma no rastrea y tu llave privada nunca sale del navegador**.
 
 ## Quién está detrás
 
 firmar.ec es un proyecto **open-source sin fines de lucro** de **[IDK Manager](https://idkmanager.com)**, un taller de software y servicios técnicos en Quito, Ecuador. Construimos y operamos esta herramienta como contribución al ecosistema digital ecuatoriano.
 
-No cobramos por el servicio. No hay plan premium. No hay suscripción. No hay publicidad. No hay telemetría.
+No cobramos por el servicio. No hay plan premium. No hay suscripción. No hay publicidad. La herramienta de firma no envía telemetría; el sitio informativo mide las visitas con Microsoft Clarity (ver [Aviso de Privacidad](/privacidad/)).
 
 El costo de mantenimiento (dominio, hosting, certificados, mantenimiento del código) lo asume IDK Manager. La filosofía que guía el proyecto: **una herramienta crítica de soberanía digital no debería tener fines de lucro**.
 

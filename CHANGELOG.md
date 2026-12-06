@@ -1,3 +1,8 @@
+## Landing 0.7.12 — 2026-12-06
+
+- Privacy notice 1.2 and terms 1.1 (ES and EN) now say what the informational site loads: Microsoft Clarity (cookies `_clck`/`_clsk`, up to 1 year) and, possibly, Google Analytics. The signing tool (app.firmar.ec) carries no Clarity and no tracker. The old «no cookies, no analytics, no third parties» and «sin tracking» promises are removed from privacy, security, about, contact, FAQ, glossary, llms.txt, llms-full.txt, ai-plugin.json and the README.
+- `Analytics`, `BaseHead` and `Base` accept `clarity={false}` to keep Clarity off any page that handles documents or signing; `test/clarity-scope.test.ts` guards that scope and the new privacy copy.
+
 ## Landing 0.7.11 — 2026-12-06
 
 - Load Microsoft Clarity (project `zoyezho8ov`) on every landing page, ES and EN, through `Analytics.astro`; `PUBLIC_CLARITY_ID` overrides it and an empty value turns it off. The landing CSP (Traefik live config, repo copies and Caddyfile) now allows `www.clarity.ms` and `*.clarity.ms` for scripts and connections, plus `c.clarity.ms` and `c.bing.com` for images. The live Traefik `dynamic.yml` must be updated by hand (see DEPLOY_LOG 0.1.23).

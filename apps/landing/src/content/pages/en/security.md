@@ -2,7 +2,7 @@
 title: "Security and Transparency"
 description: "Security and technical transparency report for firmar.ec: threat model, controls, external audits, and responsible disclosure."
 lang: en
-dateModified: "2026-09-18"
+dateModified: "2026-12-06"
 datePublished: "2026-05-08"
 h1: "Security and Transparency"
 breadcrumbs:
@@ -20,7 +20,7 @@ The primary threat to contain is the **exfiltration of the signer's `.p12` priva
 - **Dedicated Web Worker** for PKCS#12 parsing + signing — terminated upon completion
 - **`CryptoKey extractable: false`** imported into the Web Crypto API — the key never exists as manipulable bytes on the JS heap
 - **Strict CSP** without `unsafe-inline` scripts + Trusted Types + COOP/COEP/CORP cross-origin isolation
-- **Zero runtime third parties** (no CDN, no Google Fonts, no analytics, no pixel)
+- **Zero third parties in the signing tool** (no CDN, no Google Fonts, no analytics or pixel scripts); the informational site loads Microsoft Clarity, described in the [Privacy Notice](/en/privacy/)
 - **SRI hashes** on every `<script>/<link>`
 - **Reproducible builds** — roadmap (toolchain pinned by digest; external `diffoscope` verification pending)
 

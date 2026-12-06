@@ -103,7 +103,7 @@ día) que caduca sola; para producción, el volumen se acuerda por contrato:
 
 ## Privacidad y seguridad
 
-- Sin telemetría. Sin analytics de terceros.
+- La herramienta de firma no envía telemetría ni lleva analítica de terceros; el sitio informativo usa Microsoft Clarity (ver el aviso de privacidad).
 - CSP estricta (sin `unsafe-inline` en scripts, sin `eval`).
 - Service Worker custom intercepta `/share` para evitar enviar PDF al servidor.
 - 17 raíces ARCOTEL ancladas con SHA-256 y verificación SRI.

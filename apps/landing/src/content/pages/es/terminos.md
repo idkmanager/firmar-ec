@@ -1,20 +1,21 @@
 ---
 title: "Términos y Condiciones"
-description: "Términos y condiciones de uso del servicio firmar.ec. Versión 1.0."
+description: "Términos y condiciones de uso del servicio firmar.ec. Versión 1.1."
 lang: es
 datePublished: "2026-05-08"
+dateModified: "2026-12-06"
 h1: "Términos y Condiciones"
 breadcrumbs:
   - { name: "Términos y Condiciones", url: "https://firmar.ec/terminos/" }
 ---
 
-**Versión 1.0** · Vigente desde 2026-05-08
+**Versión 1.1** · Vigente desde 2026-05-08 · Última actualización 2026-12-06
 
 Al usar firmar.ec aceptas estos términos. Si no estás de acuerdo, no uses el servicio.
 
 ## 1. Naturaleza del servicio
 
-firmar.ec es una **herramienta open-source gratuita** operada por IDK Manager como contribución al ecosistema digital ecuatoriano. **No es un servicio comercial**, no hay plan premium, no recibimos pagos, y no recolectamos datos personales en servidor.
+firmar.ec es una **herramienta open-source gratuita** operada por IDK Manager como contribución al ecosistema digital ecuatoriano. **No es un servicio comercial**, no hay plan premium, no recibimos pagos, y no recolectamos datos personales en servidor. El sitio informativo usa Microsoft Clarity (y podemos usar Google Analytics) para medir cómo se navega, con cookies propias; la herramienta de firma no los carga. Detalle y cómo oponerte en el [Aviso de Privacidad](/privacidad/).
 
 El procesamiento criptográfico (firma y verificación) ocurre **íntegramente en tu navegador**. No actuamos como custodios de tu certificado ni de tus documentos.
 

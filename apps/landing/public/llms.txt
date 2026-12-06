@@ -66,7 +66,7 @@
 
 ## Legal y políticas
 
-- [Privacidad](https://firmar.ec/privacidad/): tratamiento de datos LOPDP, cero recolección.
+- [Privacidad](https://firmar.ec/privacidad/): tratamiento de datos LOPDP, cookies y medición (Microsoft Clarity).
 - [Términos](https://firmar.ec/terminos/): condiciones de uso.
 
 ## Optional

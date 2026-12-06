@@ -9,7 +9,7 @@
 Características clave:
 
 - **100% en el navegador**: la firma sucede client-side con WebCrypto + pkijs. Ni el PDF, ni la llave privada, ni el certificado abandonan el dispositivo del usuario.
-- **Cero recolección de datos**: no requiere registro, no usa cookies de tracking, no envía telemetría.
+- **Nada de tu documento ni de tu llave se recolecta**: no requiere registro y la herramienta de firma no envía telemetría. El sitio informativo usa Microsoft Clarity (cookies `_clck` y `_clsk`) y podría usar Google Analytics; ver /privacidad/.
 - **PAdES (PDF Advanced Electronic Signatures)** ETSI EN 319 142: perfiles B-B (básica), B-T (con timestamp TSA), B-LT (con info de revocación OCSP/CRL), B-LTA (con timestamp de archivo para validez a largo plazo).
 - **Validez legal en Ecuador** bajo la Ley de Comercio Electrónico, Firmas y Mensajes de Datos (LCE 2002-67) y su reglamento.
 - **Cumplimiento LOPDP** (Ley Orgánica de Protección de Datos Personales) por diseño: privacy-by-default.
@@ -83,8 +83,8 @@ Resultado posible:
 ## Privacidad y seguridad
 
 - **Sin servidor de firma**: firmar.ec NO opera un backend que procese llaves o PDFs.
-- **Sin cookies de tracking**: solo storage local para preferencias UI (idioma, tema).
-- **Sin GA/Pixel** en la app de firma; landing puede llevar analítica de tráfico anónima.
+- **Herramienta de firma (app.firmar.ec)**: sin Clarity ni ningún rastreador; solo storage local para preferencias UI (idioma, tema).
+- **Sitio informativo (firmar.ec)**: usa Microsoft Clarity (mapas de calor y grabaciones, cookies `_clck` y `_clsk`) y podría usar Google Analytics. Detalle en /privacidad/.
 - **CSP estricta**: `script-src 'self'` + `require-trusted-types-for 'script'`.
 - **Service worker** sirve la app offline tras primer load.
 - **Cosign**: cada release de la app es firmada con [cosign](https://www.sigstore.dev/) (clave pública en https://firmar.ec/.well-known/cosign.pub).

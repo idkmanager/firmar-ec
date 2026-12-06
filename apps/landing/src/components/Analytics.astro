@@ -1,10 +1,18 @@
 ---
 /**
- * Cookieless, privacy-first measurement — marketing landing ONLY (never the PWA).
+ * Measurement for the INFORMATIVE site only (marketing landing, never the PWA).
  *
- * Everything here is INERT unless its PUBLIC_* env var is set at build time, so an
- * unconfigured build emits byte-identical HTML and the "sin tracking · LOPDP por
- * diseño" promise holds until measurement is deliberately turned on.
+ * Honest scope, mirrored in the privacy policy (privacidad.md / privacy.md):
+ *   - Microsoft Clarity (heatmaps + session replay, sets the _clck/_clsk cookies,
+ *     Microsoft processes the data) runs on every informative page. It is ALWAYS on
+ *     (no consent banner, owner decision) and the policy says so.
+ *   - Cloudflare Web Analytics and the aggregate conversion beacon are cookieless.
+ *   - The signing/verification tool lives in the PWA (app.firmar.ec), a separate app
+ *     that never renders this component and whose CSP does not allow Clarity. A landing
+ *     page that ever hosts a file picker, an iframe of the tool or any signing flow must
+ *     pass `clarity={false}` to Base/BaseHead (guarded by test/clarity-scope.test.ts).
+ *
+ * Everything but Clarity is INERT unless its PUBLIC_* env var is set at build time:
  *
  *   - PUBLIC_CF_BEACON_TOKEN  Cloudflare Web Analytics (no cookies, no PII). The
  *     landing CSP already allows static.cloudflareinsights.com (Caddyfile.landing).
@@ -16,14 +24,20 @@
  *     it to an empty string at build time to disable. Needs the Clarity hosts in the
  *     CSP (infra/traefik/middlewares.yml is the live one, Caddyfile.landing the origin).
  *
- * The Meta Pixel is intentionally absent: it needs cookies, a CSP change and explicit
- * LOPDP consent, so it belongs to the paid phase — see docs/marketing/social/medicion.md.
+ * The Meta Pixel and Google Analytics are not loaded (the privacy notice says Google Analytics
+ * "may" be used). They need a CSP change and a decision on consent, so they belong to the
+ * paid phase — see docs/marketing/social/medicion.md.
  */
+interface Props {
+  /** Set to false on any page that handles documents, certificates or signing. */
+  clarity?: boolean;
+}
+const { clarity = true } = Astro.props;
 const cfToken = import.meta.env.PUBLIC_CF_BEACON_TOKEN;
 const eventsEndpoint = import.meta.env.PUBLIC_EVENTS_ENDPOINT;
 const enabled = Boolean(cfToken || eventsEndpoint);
 // `??` (not `||`): an explicit empty string turns Clarity off for QA/preview builds.
-const clarityId = import.meta.env.PUBLIC_CLARITY_ID ?? 'zoyezho8ov';
+const clarityId = clarity ? (import.meta.env.PUBLIC_CLARITY_ID ?? 'zoyezho8ov') : '';
 if (clarityId && !/^[a-z0-9]{6,16}$/i.test(clarityId)) {
   throw new Error(
     `[Analytics] PUBLIC_CLARITY_ID invalido: "${clarityId}" (se espera el ID alfanumerico de Clarity).`,

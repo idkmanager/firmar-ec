@@ -53,6 +53,8 @@ interface Props {
   jsonld?: object[];
   hreflangs?: { es?: string; en?: string };
   noindex?: boolean;
+  /** false = no Microsoft Clarity on this page (document/signing pages). Default true. */
+  clarity?: boolean;
 }
 
 const {
@@ -65,6 +67,7 @@ const {
   jsonld = [],
   hreflangs = {},
   noindex = false,
+  clarity = true,
 } = Astro.props;
 
 // El seam GANA sobre la prop de la página — ver comentario del import arriba.
@@ -119,4 +122,4 @@ const fullTitle = effectiveTitle.includes(SITE.name)
   <script type="application/ld+json" set:html={JSON.stringify(data)} />
 ))}
 
-<Analytics />
+<Analytics clarity={clarity} />

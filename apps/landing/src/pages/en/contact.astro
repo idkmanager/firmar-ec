@@ -7,8 +7,8 @@ const lang = getLangFromUrl(Astro.url);
 const title = lang === 'es' ? 'Contacto' : 'Contact';
 const description =
   lang === 'es'
-    ? 'Cómo contactar a firmar.ec. Sin formularios JS, sin tracking. Tres canales públicos según la naturaleza de tu mensaje.'
-    : 'How to reach firmar.ec. No JS forms, no tracking. Three public channels by nature of your message.';
+    ? 'Cómo contactar a firmar.ec. Sin formularios JS. Tres canales públicos según la naturaleza de tu mensaje.'
+    : 'How to reach firmar.ec. No JS forms. Three public channels by nature of your message.';
 
 const channels =
   lang === 'es'
@@ -68,7 +68,7 @@ const channels =
 >
   <p class="lead">
     {lang === 'es'
-      ? 'Tres canales públicos según el motivo. Usamos GitHub para soporte e incidentes de seguridad (sin email ni formularios con tracking). Para datos personales, el controlador legal es IDK Manager.'
+      ? 'Tres canales públicos según el motivo. Usamos GitHub para soporte e incidentes de seguridad (sin email ni formularios). Para datos personales, el controlador legal es IDK Manager.'
       : 'Three public channels by reason. We use GitHub for support and security incidents (no email, no tracked forms). For personal data, the legal controller is IDK Manager.'}
   </p>
 

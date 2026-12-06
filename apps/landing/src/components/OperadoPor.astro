@@ -26,8 +26,8 @@ const lang = getLangFromUrl(Astro.url);
     </h2>
     <p class="text-ink-600 dark:text-ink-300 max-w-2xl mx-auto">
       {lang === 'es'
-        ? 'firmar.ec es un proyecto open-source sin fines de lucro de IDK Manager, taller de software y servicios técnicos en Quito, Ecuador. Construimos y mantenemos esta herramienta como contribución al ecosistema digital ecuatoriano. No cobramos por el servicio. No hay plan premium. No hay tracking.'
-        : 'firmar.ec is an open-source non-profit project by IDK Manager, a software studio and technical services workshop in Quito, Ecuador. We build and maintain this tool as a contribution to the Ecuadorian digital ecosystem. No charges. No premium tier. No tracking.'}
+        ? 'firmar.ec es un proyecto open-source sin fines de lucro de IDK Manager, taller de software y servicios técnicos en Quito, Ecuador. Construimos y mantenemos esta herramienta como contribución al ecosistema digital ecuatoriano. No cobramos por el servicio. No hay plan premium. La herramienta de firma no rastrea; el sitio mide visitas con Microsoft Clarity.'
+        : 'firmar.ec is an open-source non-profit project by IDK Manager, a software studio and technical services workshop in Quito, Ecuador. We build and maintain this tool as a contribution to the Ecuadorian digital ecosystem. No charges. No premium tier. The signing tool does not track you; the site measures visits with Microsoft Clarity.'}
     </p>
     <p class="mt-4 text-sm text-ink-500">
       {lang === 'es' ? 'Contacto:' : 'Contact:'} <a class="text-brand-500 underline" href={SITE.contactUrl} rel="noopener">GitHub Issues</a>
