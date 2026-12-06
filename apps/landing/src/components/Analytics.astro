@@ -11,12 +11,28 @@
  *   - PUBLIC_EVENTS_ENDPOINT  same-origin URL (CSP connect-src 'self') that receives
  *     aggregate conversion-event beacons, e.g. /api/stats/event. No PII, no cookies.
  *
+ *   - PUBLIC_CLARITY_ID       Microsoft Clarity project ID (session replay + heatmaps).
+ *     Public by design (it ships in the page). Defaults to the firmar.ec project; set
+ *     it to an empty string at build time to disable. Needs the Clarity hosts in the
+ *     CSP (infra/traefik/middlewares.yml is the live one, Caddyfile.landing the origin).
+ *
  * The Meta Pixel is intentionally absent: it needs cookies, a CSP change and explicit
  * LOPDP consent, so it belongs to the paid phase — see docs/marketing/social/medicion.md.
  */
 const cfToken = import.meta.env.PUBLIC_CF_BEACON_TOKEN;
 const eventsEndpoint = import.meta.env.PUBLIC_EVENTS_ENDPOINT;
 const enabled = Boolean(cfToken || eventsEndpoint);
+// `??` (not `||`): an explicit empty string turns Clarity off for QA/preview builds.
+const clarityId = import.meta.env.PUBLIC_CLARITY_ID ?? 'zoyezho8ov';
+if (clarityId && !/^[a-z0-9]{6,16}$/i.test(clarityId)) {
+  throw new Error(
+    `[Analytics] PUBLIC_CLARITY_ID invalido: "${clarityId}" (se espera el ID alfanumerico de Clarity).`,
+  );
+}
+// Official async Clarity snippet, with the project ID inlined so the tag URL is greppable in dist.
+const clarityScript = clarityId
+  ? `(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/${clarityId}";y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script");`
+  : '';
 
 // Build-time honesty: a token that is set but doesn't look like a Cloudflare Web
 // Analytics beacon token (32 hex chars) is almost always a wrong/leftover value
@@ -29,6 +45,7 @@ if (cfToken && !/^[0-9a-f]{32}$/i.test(cfToken)) {
   );
 }
 ---
+{clarityScript && <script is:inline set:html={clarityScript} />}
 {cfToken && (
   <script
     is:inline

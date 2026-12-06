@@ -1,3 +1,7 @@
+## Landing 0.7.11 — 2026-12-06
+
+- Load Microsoft Clarity (project `zoyezho8ov`) on every landing page, ES and EN, through `Analytics.astro`; `PUBLIC_CLARITY_ID` overrides it and an empty value turns it off. The landing CSP (Traefik live config, repo copies and Caddyfile) now allows `www.clarity.ms` and `*.clarity.ms` for scripts and connections, plus `c.clarity.ms` and `c.bing.com` for images. The live Traefik `dynamic.yml` must be updated by hand (see DEPLOY_LOG 0.1.23).
+
 ## Landing 0.7.10 — 2026-11-26
 
 - Add a wide «Nuevo · Acuerdos» band to the home «Explora» grid linking to acuerdos.firmar.ec (utm_source=firmar.ec, utm_medium=home); acceptance wording only, no legal-validity claims.

@@ -15,7 +15,7 @@ http:
         # la del origen (Caddy) — para cambiarla en prod hay que editar el
         # dynamic.yml del TrueNAS, no solo el Caddyfile.
         # cloudflareinsights.com: permite el beacon de CF Web Analytics (2026-05-23).
-        contentSecurityPolicy: "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-hashes' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+        contentSecurityPolicy: "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-hashes' https://static.cloudflareinsights.com https://www.clarity.ms https://*.clarity.ms; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://c.clarity.ms https://c.bing.com; font-src 'self'; connect-src 'self' https://cloudflareinsights.com https://www.clarity.ms https://*.clarity.ms; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
         customResponseHeaders:
           Permissions-Policy: "accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=(), clipboard-write=(), interest-cohort=()"
           Cross-Origin-Opener-Policy: "same-origin"
