@@ -34,8 +34,8 @@ This table compares the **`.p12` file** format. Validity periods differ: compare
 | Provider and source | Validity | Price with VAT |
 |---|---|---|
 | [ICERT-EC · Judiciary Council](https://www.icert.fje.gob.ec/tarifas-certificados/) | 2 years | **USD 27.60** |
-| [Uanataca · Namirial, in our store](https://tienda.firmar.ec/precios?utm_source=landing&utm_medium=pricing-table-en) | 1 year | **USD 23.60** |
-| [Uanataca · Namirial, in our store](https://tienda.firmar.ec/precios?utm_source=landing&utm_medium=pricing-table-en) | 2 years | **USD 35.90** |
+| Uanataca · Namirial, in our store | 1 year | **USD 23.60** |
+| Uanataca · Namirial, in our store | 2 years | **USD 35.90** |
 | [Security Data · official price selector](https://www.securitydata.net.ec/firma-electronica-en-ecuador/) | By option | **Check price** |
 
 **Checked on 16 September 2026.** Prices and promotions may change. Confirm the final amount and storage format through the provider's channel before paying. Security Data's page states that all prices include VAT; check the amount for the selected holder profile and validity period.
@@ -54,7 +54,7 @@ This table compares the **`.p12` file** format. Validity periods differ: compare
 
 Check the holder's profile, required information and certificate compatibility with your provider and invoicing system. ICERT-EC's [official application instructions](https://www.icert.fje.gob.ec/solicitud-certificado/) say to register the **RUC** when a file certificate will be used for invoicing.
 
-Do not choose solely by the lowest amount: short-validity products may have restrictions. For example, the [tienda.firmar.ec catalogue](https://tienda.firmar.ec/precios) states that its **7-day certificate is issued without a RUC and cannot be used for SRI electronic invoicing**.
+Do not choose solely by the lowest amount: short-validity products may have restrictions. For example, the tienda.firmar.ec catalogue states that its **7-day certificate is issued without a RUC and cannot be used for SRI electronic invoicing**.
 
 Signing an invoice's PDF also does not replace the XML signature produced by your invoicing system.
 
@@ -66,6 +66,6 @@ Signing PDFs at [app.firmar.ec](https://app.firmar.ec/firmar) is free. You can u
 
 ## How do I get started?
 
-If you do not have a certificate, read [how to obtain an electronic certificate](/en/how-to-get-an-electronic-certificate/) and confirm the price with your chosen issuer. You can check the Uanataca · Namirial certificate in [our store](https://tienda.firmar.ec/precios?utm_source=landing&utm_medium=pricing-faq-en). Once you receive your file and password, follow the [sign documents online guide](/en/sign-documents-online/).
+If you do not have a certificate, read [how to obtain an electronic certificate](/en/how-to-get-an-electronic-certificate/) and confirm the price with your chosen issuer. You can check the Uanataca · Namirial certificate in our store. Once you receive your file and password, follow the [sign documents online guide](/en/sign-documents-online/).
 
 [I already have a certificate: sign a PDF](https://app.firmar.ec/firmar)

@@ -1,5 +1,6 @@
 ---
 import { getEntry, render } from 'astro:content';
+import ArticleStoreCta from '../../components/ArticleStoreCta.astro';
 import ArticleSeo from '../../layouts/ArticleSeo.astro';
 
 const entry = await getEntry('pages', 'en/pricing');
@@ -20,5 +21,7 @@ const articleProps = {
 };
 ---
 <ArticleSeo {...articleProps}>
+  <ArticleStoreCta slot="header-action" topic="pricing" position="top" />
   <Content />
+  <ArticleStoreCta topic="pricing" position="tool" />
 </ArticleSeo>

@@ -1,5 +1,6 @@
 ---
 import { getEntry, render } from 'astro:content';
+import ArticleStoreCta from '../../components/ArticleStoreCta.astro';
 import ArticleSeo from '../../layouts/ArticleSeo.astro';
 import { howTo } from '../../lib/jsonld.ts';
 
@@ -13,11 +14,27 @@ const howToData = howTo({
   name: data.h1 ?? data.title,
   description: data.description,
   steps: [
-    { name: 'Open the app', text: 'Visit app.firmar.ec/firmar in your browser.', url: 'https://app.firmar.ec/firmar' },
-    { name: 'Select the PDF and place the visible signature', text: 'Choose the page and position of the signature box.' },
-    { name: 'Select your certificate', text: 'Load the .p12 or .pfx file belonging to the person who must sign.' },
-    { name: 'Check the password and sign', text: "Enter the file's password, review the holder and summary, and press Sign PDF." },
-    { name: 'Download and verify', text: 'Save the signed PDF and check its signature before submitting it.' },
+    {
+      name: 'Open the app',
+      text: 'Visit app.firmar.ec/firmar in your browser.',
+      url: 'https://app.firmar.ec/firmar',
+    },
+    {
+      name: 'Select the PDF and place the visible signature',
+      text: 'Choose the page and position of the signature box.',
+    },
+    {
+      name: 'Select your certificate',
+      text: 'Load the .p12 or .pfx file belonging to the person who must sign.',
+    },
+    {
+      name: 'Check the password and sign',
+      text: "Enter the file's password, review the holder and summary, and press Sign PDF.",
+    },
+    {
+      name: 'Download and verify',
+      text: 'Save the signed PDF and check its signature before submitting it.',
+    },
   ],
 });
 
@@ -34,6 +51,8 @@ const articleProps = {
 };
 ---
 <ArticleSeo {...articleProps}>
+  <ArticleStoreCta slot="header-action" topic="sign" position="top" />
   <Content />
+  <ArticleStoreCta topic="sign" position="tool" />
   <script type="application/ld+json" set:html={JSON.stringify(howToData)}></script>
 </ArticleSeo>

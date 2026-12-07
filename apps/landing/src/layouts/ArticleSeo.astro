@@ -63,6 +63,7 @@ const jsonld = [
           <span> · {lang === 'es' ? 'actualizado' : 'updated'} <time datetime={dateModified}>{new Date(dateModified).toLocaleDateString(lang === 'es' ? 'es-EC' : 'en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</time></span>
         )}
       </p>
+      <slot name="header-action" />
     </header>
     <div class="prose prose-lg dark:prose-invert">
       <slot />

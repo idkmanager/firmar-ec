@@ -1,5 +1,6 @@
 ---
 import { getEntry, render } from 'astro:content';
+import ArticleStoreCta from '../components/ArticleStoreCta.astro';
 import ArticleSeo from '../layouts/ArticleSeo.astro';
 import { howTo } from '../lib/jsonld.ts';
 
@@ -13,11 +14,27 @@ const howToData = howTo({
   name: data.h1 ?? data.title,
   description: data.description,
   steps: [
-    { name: 'Abre la app', text: 'Visita app.firmar.ec/firmar en tu navegador.', url: 'https://app.firmar.ec/firmar' },
-    { name: 'Selecciona el PDF y coloca la firma visible', text: 'Elige la página y la posición del cuadro de firma.' },
-    { name: 'Selecciona tu certificado', text: 'Carga el archivo .p12 o .pfx del titular que debe firmar.' },
-    { name: 'Comprueba la contraseña y firma', text: 'Introduce la contraseña del archivo, revisa el titular y el resumen, y pulsa Firmar PDF.' },
-    { name: 'Descarga y verifica', text: 'Guarda el PDF firmado y comprueba su firma antes de entregarlo.' },
+    {
+      name: 'Abre la app',
+      text: 'Visita app.firmar.ec/firmar en tu navegador.',
+      url: 'https://app.firmar.ec/firmar',
+    },
+    {
+      name: 'Selecciona el PDF y coloca la firma visible',
+      text: 'Elige la página y la posición del cuadro de firma.',
+    },
+    {
+      name: 'Selecciona tu certificado',
+      text: 'Carga el archivo .p12 o .pfx del titular que debe firmar.',
+    },
+    {
+      name: 'Comprueba la contraseña y firma',
+      text: 'Introduce la contraseña del archivo, revisa el titular y el resumen, y pulsa Firmar PDF.',
+    },
+    {
+      name: 'Descarga y verifica',
+      text: 'Guarda el PDF firmado y comprueba su firma antes de entregarlo.',
+    },
   ],
 });
 
@@ -34,6 +51,8 @@ const articleProps = {
 };
 ---
 <ArticleSeo {...articleProps}>
+  <ArticleStoreCta slot="header-action" topic="sign" position="top" />
   <Content />
+  <ArticleStoreCta topic="sign" position="tool" />
   <script type="application/ld+json" set:html={JSON.stringify(howToData)}></script>
 </ArticleSeo>
