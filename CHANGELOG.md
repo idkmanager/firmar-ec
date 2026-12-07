@@ -1,3 +1,8 @@
+## Landing 0.7.13 — 2026-12-07
+
+- Two store calls to action on each of the three pages with the most search traffic (sign online, verify PDF, prices; ES and EN): one near the top and one next to the tool. Links come from `lib/store-cta.ts` with `utm_source=landing`, `utm_medium=cta`, `utm_campaign=<page slug>` and `utm_content=top|tool`, so the store can tell which page and position lead to a purchase. The existing store links in the prices table stay as they were.
+- `scripts/check-store-cta.mjs` runs after the build and fails it if any of those six pages is missing either CTA or a UTM parameter.
+
 ## Landing 0.7.12 — 2026-12-06
 
 - Privacy notice 1.2 and terms 1.1 (ES and EN) now say what the informational site loads: Microsoft Clarity (cookies `_clck`/`_clsk`, up to 1 year) and, possibly, Google Analytics. The signing tool (app.firmar.ec) carries no Clarity and no tracker. The old «no cookies, no analytics, no third parties» and «sin tracking» promises are removed from privacy, security, about, contact, FAQ, glossary, llms.txt, llms-full.txt, ai-plugin.json and the README.
