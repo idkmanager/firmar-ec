@@ -14,6 +14,8 @@ export const STORE_URL = (import.meta.env.PUBLIC_STORE_URL ?? 'https://tienda.fi
  * Enlace a la tienda con atribución UTM mínima (origen = landing). `medium` =
  * superficie (header/hero/footer/certnotice). Sin utm_campaign/utm_content: la URL
  * se queda corta y legible (la atribución por guía se vio como ruido para el usuario).
+ * Excepción deliberada: los CTA de las guías (src/lib/store-cta.ts) sí llevan
+ * utm_campaign y utm_content, para medir qué página y qué posición convierten.
  */
 export function storeLink(medium: string): string {
   return `${STORE_URL}/?utm_source=landing&utm_medium=${encodeURIComponent(medium)}`;

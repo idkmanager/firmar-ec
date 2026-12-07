@@ -127,7 +127,7 @@ export const ui = {
     'store.verify.tool': 'Get a signing certificate',
     'store.pricing.top': 'View prices in the store',
     'store.pricing.prompt': 'How long do you need your certificate to last?',
-    'store.pricing.tool': 'Compare terms and prices',
+    'store.pricing.tool': 'Compare validity periods and prices',
     'cta.instalar_app': 'Install app',
     'cta.app_descripcion': 'Launch the PWA on app.firmar.ec',
     'footer.app': 'App',
