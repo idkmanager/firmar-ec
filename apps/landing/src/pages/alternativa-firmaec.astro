@@ -1,5 +1,6 @@
 ---
 import { getEntry, render } from 'astro:content';
+import ArticleStoreCta from '../components/ArticleStoreCta.astro';
 import ArticleSeo from '../layouts/ArticleSeo.astro';
 
 const entry = await getEntry('pages', 'es/alternativa-firmaec');
@@ -20,4 +21,5 @@ const articleProps = {
 ---
 <ArticleSeo {...articleProps}>
   <Content />
+  <ArticleStoreCta topic="renew" position="tool" />
 </ArticleSeo>

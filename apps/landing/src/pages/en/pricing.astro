@@ -1,6 +1,7 @@
 ---
 import { getEntry, render } from 'astro:content';
 import ArticleStoreCta from '../../components/ArticleStoreCta.astro';
+import { certificatePricesDate, fillCertificatePrices } from '../../data/certificate-prices.ts';
 import ArticleSeo from '../../layouts/ArticleSeo.astro';
 
 const entry = await getEntry('pages', 'en/pricing');
@@ -14,10 +15,13 @@ const articleProps = {
   routeKey: 'precios',
   h1: data.h1 ?? data.title,
   datePublished: data.datePublished,
-  ...(data.dateModified !== undefined ? { dateModified: data.dateModified } : {}),
+  dateModified: certificatePricesDate,
   breadcrumbs: data.breadcrumbs,
   related: data.related,
-  faq: data.faq,
+  faq: data.faq?.map(({ question, answer }) => ({
+    question,
+    answer: fillCertificatePrices(answer, 'en'),
+  })),
 };
 ---
 <ArticleSeo {...articleProps}>

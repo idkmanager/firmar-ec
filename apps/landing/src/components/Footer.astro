@@ -1,13 +1,20 @@
 ---
 import { getLangFromUrl, localizedUrl, useTranslations } from '../i18n/utils.ts';
 import { SITE } from '../lib/jsonld.ts';
-import { storeLink } from '../lib/store.ts';
-import IdkmanagerMark from './IdkmanagerMark.astro';
+import { storeCampaign, storeLink } from '../lib/store.ts';
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 const year = new Date().getFullYear();
-const buyUrl = storeLink('footer');
+const campaign = storeCampaign(Astro.url.pathname);
+const buyUrl = storeLink('footer', campaign);
+const operatorUrl = new URL(SITE.operatorUrl);
+operatorUrl.search = new URLSearchParams({
+  utm_source: 'firmar.ec',
+  utm_medium: 'footer',
+  utm_campaign: 'cross_sell',
+  utm_content: campaign,
+}).toString();
 ---
 <footer class="border-t border-ink-200 dark:border-ink-800 mt-16">
   <div class="container py-12 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-6">
@@ -20,15 +27,14 @@ const buyUrl = storeLink('footer');
           ? 'PWA pública ecuatoriana de firma y verificación de PDFs. Open source. Cumple LOPDP por diseño.'
           : 'Ecuadorian public PWA for signing and verifying PDFs. Open source. LOPDP-compliant by design.'}
       </p>
-      <p class="mt-3 text-xs text-ink-500 flex items-center flex-wrap gap-x-2 gap-y-1">
-        <span>{t('footer.operado')}</span>
+      <p class="mt-3 text-xs">
         <a
-          class="inline-flex items-center gap-1.5 text-ink-700 dark:text-ink-300 hover:text-brand-500 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2 focus-visible:ring-offset-ink-50 dark:focus-visible:ring-offset-ink-950 rounded"
-          href={SITE.operatorUrl}
-          aria-label="IDKMANAGER — idkmanager.com"
+          class="rounded text-ink-700 underline underline-offset-4 hover:text-brand-500 focus-visible:ring-2 focus-visible:ring-brand-500 dark:text-ink-300"
+          href={operatorUrl.href}
         >
-          <IdkmanagerMark size="sm" />
-          <span class="i-lucide-arrow-up-right text-xs opacity-60" aria-hidden="true"></span>
+          {lang === 'es'
+            ? 'firmar.ec es de IDKMANAGER: alquiler de laptops y servidores para empresas'
+            : 'firmar.ec is operated by IDKMANAGER: laptop and server rentals for businesses'}
         </a>
       </p>
       <a

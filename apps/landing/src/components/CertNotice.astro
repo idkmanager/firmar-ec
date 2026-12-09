@@ -3,9 +3,9 @@
 // tienda.firmar.ec. CTA primario a la tienda (cero-custodia: el .p12 llega al correo
 // del cliente) + CTA secundario a la firma gratis. URL de tienda por env (sin hardcode).
 import { getLangFromUrl } from '../i18n/utils.ts';
-import { storeLink } from '../lib/store.ts';
+import { storeCampaign, storeLink } from '../lib/store.ts';
 const lang = getLangFromUrl(Astro.url);
-const buyUrl = storeLink('certnotice');
+const buyUrl = storeLink('certnotice', storeCampaign(Astro.url.pathname));
 ---
 <aside class="not-prose my-8 rounded-xl border border-brand-400 bg-brand-500/10 p-5 md:p-6">
   <p class="text-xs font-mono uppercase tracking-wider text-brand-600 dark:text-brand-400 mb-2">

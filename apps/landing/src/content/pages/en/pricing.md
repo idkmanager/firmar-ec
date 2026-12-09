@@ -3,7 +3,6 @@ title: "How much does an electronic signature cost in Ecuador? 2026"
 description: "Compare published electronic certificate prices in Ecuador by .p12 format, validity and VAT. Understand the difference between a certificate and a signing tool."
 lang: en
 datePublished: "2026-05-29"
-dateModified: "2026-12-07"
 h1: "How much does an electronic signature cost in Ecuador?"
 breadcrumbs:
   - { name: "Electronic signature prices", url: "https://firmar.ec/en/pricing/" }
@@ -14,7 +13,7 @@ related:
   - { title: "Sign with Security Data", href: "/en/how-to-sign-with-security-data-certificate/" }
 faq:
   - question: "How much does an electronic signature cost in Ecuador in 2026?"
-    answer: "It depends on the provider, validity period and storage format. As examples checked on 16 September 2026, ICERT-EC's file certificate costs USD 27.60 for two years, and the Uanataca · Namirial certificate sold at tienda.firmar.ec costs USD 23.60 for one year. Both prices include VAT. These are not a single rate for the whole market."
+    answer: "It depends on the provider, validity period and storage format. As examples checked on 16 September 2026, ICERT-EC's file certificate costs USD 27.60 for two years, and the Uanataca · Namirial certificate sold at tienda.firmar.ec costs USD {{oneYear}} for one year. Both prices include VAT. These are not a single rate for the whole market."
   - question: "Is signing a PDF free if I already have a certificate?"
     answer: "Yes. You can use the firmar.ec web tool to sign PDFs free of charge with your .p12 or .pfx certificate and its password. You pay your chosen provider separately for buying and renewing the certificate."
   - question: "Does the price of a file certificate include a USB token?"
@@ -23,7 +22,7 @@ faq:
     answer: "Yes. tienda.firmar.ec sells file certificates issued by Uanataca · Namirial. The PDF signing web tool is independent of that purchase and can be used with compatible certificates obtained from other providers."
 ---
 
-**The price of an electronic signature in Ecuador depends on the issuer, validity period and certificate format.** As examples with published sources, **ICERT-EC offers the `.p12` file for USD 27.60 for two years**, while **tienda.firmar.ec lists USD 23.60 for one year** for a Uanataca · Namirial certificate. Both amounts include VAT and were checked on **16 September 2026**.
+**The price of an electronic signature in Ecuador depends on the issuer, validity period and certificate format.** As examples with published sources, **ICERT-EC offers the `.p12` file for USD 27.60 for two years**, while **tienda.firmar.ec lists USD {{oneYear}} for one year** for a Uanataca · Namirial certificate. Both amounts include VAT and were checked on **16 September 2026**.
 
 **Signing a PDF with the firmar.ec web tool is free.** What you buy from a provider is the electronic certificate; you then use it with a compatible signing tool.
 
@@ -34,11 +33,12 @@ This table compares the **`.p12` file** format. Validity periods differ: compare
 | Provider and source | Validity | Price with VAT |
 |---|---|---|
 | [ICERT-EC · Judiciary Council](https://www.icert.fje.gob.ec/tarifas-certificados/) | 2 years | **USD 27.60** |
-| [Uanataca · Namirial, in our store](https://tienda.firmar.ec/precios?utm_source=landing&utm_medium=pricing-table-en) | 1 year | **USD 23.60** |
-| [Uanataca · Namirial, in our store](https://tienda.firmar.ec/precios?utm_source=landing&utm_medium=pricing-table-en) | 2 years | **USD 35.90** |
+| [Uanataca · Namirial, in our store](https://tienda.firmar.ec/precios?utm_source=landing&utm_medium=pricing-table-en) | 1 year | **USD {{oneYear}}** |
+| [Uanataca · Namirial, in our store](https://tienda.firmar.ec/precios?utm_source=landing&utm_medium=pricing-table-en) | 2 years | **USD {{twoYears}}** |
+| [Uanataca · Namirial, in our store](https://tienda.firmar.ec/precios?utm_source=landing&utm_medium=pricing-table-en) | 7 days | **USD {{sevenDays}}** |
 | [Security Data · official price selector](https://www.securitydata.net.ec/firma-electronica-en-ecuador/) | By option | **Check price** |
 
-**Checked on 16 September 2026.** Prices and promotions may change. Confirm the final amount and storage format through the provider's channel before paying. Security Data's page states that all prices include VAT; check the amount for the selected holder profile and validity period.
+**Store prices checked on {{pricesDate}}.** Prices and promotions may change. Confirm the final amount and storage format through the provider's channel before paying. Security Data's page states that all prices include VAT; check the amount for the selected holder profile and validity period.
 
 **Commercial disclosure:** tienda.firmar.ec is part of our service and sells Uanataca · Namirial certificates. This selection does not cover the whole market or establish which provider is cheapest. You can find other issuers in the [certificate authority comparison](/en/certificate-issuers-ecuador/).
 

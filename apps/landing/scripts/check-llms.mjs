@@ -1,5 +1,5 @@
 // Post-build guard: every Spanish page in the generated sitemap must be
-// listed in public/llms.txt, so the LLM-facing index never drifts when new
+// listed in the published llms.txt, so the LLM-facing index never drifts when new
 // pages ship (it went stale for 46 days after /compatibilidad/ was created).
 // English pages are curated by hand (only key ones are listed) and are not
 // enforced. Add a URL to EXCEPTIONS only with a reason.
@@ -51,7 +51,7 @@ export const isExempt = (url) =>
  *  fire it and exit the test process). */
 export function main() {
   const sitemap = readFileSync(join(ROOT, 'dist/sitemap-0.xml'), 'utf8');
-  const llms = readFileSync(join(ROOT, 'public/llms.txt'), 'utf8');
+  const llms = readFileSync(join(ROOT, 'dist/llms.txt'), 'utf8');
   const identity = readFileSync(join(ROOT, 'src/lib/jsonld.ts'), 'utf8');
   const canonicalRepository = identity.match(/githubOrg:\s*'([^']+)'/)?.[1];
   if (!canonicalRepository) throw new Error('SITE.githubOrg is missing');

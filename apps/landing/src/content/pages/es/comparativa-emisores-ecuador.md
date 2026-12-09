@@ -96,7 +96,7 @@ Esta comparativa es independiente y no reordena nada por interés propio, pero
 conviene decirlo: también vendemos certificados. En
 [tienda.firmar.ec](https://tienda.firmar.ec/precios?utm_source=landing&utm_medium=comparativa) se emiten
 certificados `.p12` de UANATACA · Namirial 100% en línea, y el precio publicado
-**ya incluye IVA** (USD 23,60 el de 1 año). La tabla de arriba identifica
+**ya incluye IVA** (USD {{oneYear}} el de 1 año). La tabla de arriba identifica
 expresamente la base de impuestos de cada fila.
 
 ### Si quieres comparar **precios publicados**

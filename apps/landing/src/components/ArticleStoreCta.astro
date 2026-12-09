@@ -1,24 +1,28 @@
 ---
 import { getLangFromUrl, useTranslations } from '../i18n/utils.ts';
 import { storeCtaLink } from '../lib/store-cta.ts';
+import { storeCampaign } from '../lib/store.ts';
 
 interface Props {
-  topic: 'sign' | 'verify' | 'pricing';
+  topic: 'sign' | 'verify' | 'pricing' | 'renew';
   position: 'top' | 'tool';
 }
 
 const { topic, position } = Astro.props;
 const t = useTranslations(getLangFromUrl(Astro.url));
-const campaign = Astro.url.pathname.split('/').filter(Boolean).pop()!;
 const href = storeCtaLink({
-  destinationPath: topic === 'pricing' ? '/precios' : '/',
-  campaign,
+  destinationPath: topic === 'pricing' || topic === 'renew' ? '/precios' : '/',
+  campaign: storeCampaign(Astro.url.pathname),
   content: position,
 });
 const action = t(`store.${topic}.${position}`);
+const buttonClass =
+  'inline-flex min-h-11 items-center justify-center gap-2 rounded-md bg-brand-500 px-4 py-2 text-sm font-semibold text-white hover:underline focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2';
 ---
 {position === 'top' ? (
-  <a href={href} class="mt-2 inline-flex min-h-11 items-center gap-2 text-sm font-medium text-brand-500 underline underline-offset-4 hover:decoration-2">
+  <a href={href} class:list={['mt-2', topic === 'renew'
+    ? buttonClass
+    : 'inline-flex min-h-11 items-center gap-2 text-sm font-medium text-brand-500 underline underline-offset-4 hover:decoration-2']}>
     {action}<span class="i-lucide-arrow-right shrink-0" aria-hidden="true"></span>
   </a>
 ) : (
@@ -26,7 +30,7 @@ const action = t(`store.${topic}.${position}`);
     <p class="font-display text-lg font-semibold leading-snug text-ink-900 dark:text-ink-100">
       {t(`store.${topic}.prompt`)}
     </p>
-    <a href={href} class="inline-flex min-h-11 items-center justify-center gap-2 rounded-md bg-brand-500 px-4 py-2 text-sm font-semibold text-white hover:underline sm:shrink-0">
+    <a href={href} class:list={[buttonClass, 'sm:shrink-0']}>
       {action}<span class="i-lucide-arrow-right shrink-0" aria-hidden="true"></span>
     </a>
   </aside>

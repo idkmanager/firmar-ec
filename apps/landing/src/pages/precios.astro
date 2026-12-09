@@ -1,27 +1,39 @@
 ---
 import { getEntry, render } from 'astro:content';
 import ArticleStoreCta from '../components/ArticleStoreCta.astro';
+import CertificatePurchase from '../components/CertificatePurchase.astro';
+import {
+  certificatePlans,
+  certificatePricesDate,
+  fillCertificatePrices,
+} from '../data/certificate-prices.ts';
 import ArticleSeo from '../layouts/ArticleSeo.astro';
 
 const entry = await getEntry('pages', 'es/precios');
 if (!entry) throw new Error('Missing content/pages/es/precios.md');
 const { Content } = await render(entry);
 const data = entry.data;
+const year = certificatePricesDate.slice(0, 4);
+const oneYearPrice = certificatePlans.oneYear.price.toFixed(2);
+const twoYearsPrice = certificatePlans.twoYears.price.toFixed(2);
 
 const articleProps = {
-  title: data.title,
-  description: data.description,
+  title: `Precio de la firma electrónica en Ecuador ${year}: $${oneYearPrice} al año`,
+  description: `Certificado de firma electrónica .p12 con IVA incluido: 1 año $${oneYearPrice}, 2 años $${twoYearsPrice}. Tabla por vigencia, qué revisar antes de pagar y compra en línea.`,
   routeKey: 'precios',
   h1: data.h1 ?? data.title,
   datePublished: data.datePublished,
-  ...(data.dateModified !== undefined ? { dateModified: data.dateModified } : {}),
+  dateModified: certificatePricesDate,
   breadcrumbs: data.breadcrumbs,
   related: data.related,
-  faq: data.faq,
+  faq: data.faq?.map(({ question, answer }) => ({
+    question,
+    answer: fillCertificatePrices(answer, 'es'),
+  })),
 };
 ---
 <ArticleSeo {...articleProps}>
-  <ArticleStoreCta slot="header-action" topic="pricing" position="top" />
+  <CertificatePurchase slot="after-title" />
   <Content />
   <ArticleStoreCta topic="pricing" position="tool" />
 </ArticleSeo>

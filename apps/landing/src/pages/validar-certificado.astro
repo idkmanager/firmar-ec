@@ -1,5 +1,6 @@
 ---
 import { getEntry, render } from 'astro:content';
+import ArticleStoreCta from '../components/ArticleStoreCta.astro';
 import ArticleSeo from '../layouts/ArticleSeo.astro';
 import { howTo } from '../lib/jsonld.ts';
 
@@ -45,6 +46,17 @@ const articleProps = {
 };
 ---
 <ArticleSeo {...articleProps}>
+  <blockquote>
+    <p>
+      <strong>¿Cómo sabes si tu certificado electrónico <code>.p12</code> es válido?</strong>
+      Súbelo a <a href="https://app.firmar.ec/#/validar-certificado">app.firmar.ec/validar-certificado</a>,
+      ingresa su contraseña y verás en segundos el <strong>titular</strong>, la <strong>cédula/RUC</strong>,
+      la <strong>entidad emisora (ACE)</strong>, las <strong>fechas de vigencia</strong> y si la cadena
+      <strong>encadena a una raíz acreditada por ARCOTEL</strong>. Es gratis, ocurre <strong>en tu navegador</strong>
+      y tu llave privada nunca se sube a ningún servidor.
+    </p>
+  </blockquote>
+  <ArticleStoreCta topic="renew" position="tool" />
   <Content />
   <script type="application/ld+json" set:html={JSON.stringify(howToData)}></script>
 </ArticleSeo>

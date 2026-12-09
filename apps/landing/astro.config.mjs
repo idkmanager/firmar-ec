@@ -3,8 +3,16 @@ import svelte from '@astrojs/svelte';
 import sitemap from '@astrojs/sitemap';
 import UnoCSS from '@unocss/astro';
 import { readFileSync } from 'node:fs';
+import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath, URL } from 'node:url';
 import { appVersionDefine } from '../pwa/appVersion.ts';
+import {
+  certificatePlans,
+  certificatePricesDate,
+  fillCertificatePrices,
+  formatCertificatePricesDate,
+  sevenDayRestriction,
+} from './src/data/certificate-prices.ts';
 import { ROUTE_MAP } from './src/i18n/utils.ts';
 
 // Sitemap hreflang: @astrojs/sitemap's i18n option only pairs URLs with the
@@ -45,12 +53,52 @@ const readDate = (file) => {
 };
 const LASTMOD = {};
 for (const [key, pair] of Object.entries(ROUTE_MAP)) {
+  if (key === 'precios') {
+    LASTMOD[stripSlash(pair.es)] = certificatePricesDate;
+    LASTMOD[stripSlash(pair.en)] = certificatePricesDate;
+    continue;
+  }
   const es = readDate(`./src/content/pages/es/${key}.md`);
   if (es) LASTMOD[stripSlash(pair.es)] = es;
   const enStem = stripSlash(pair.en).split('/').pop();
   const en = readDate(`./src/content/pages/en/${enStem}.md`);
   if (en) LASTMOD[stripSlash(pair.en)] = en;
 }
+
+function remarkCertificatePrices() {
+  return (tree, file) => {
+    const lang = file.path?.match(
+      /[\\/]pages[\\/](es|en)[\\/](?:precios|pricing|comparativa-emisores-ecuador|certificate-issuers-ecuador)\.md$/,
+    )?.[1];
+    if (!lang) return;
+
+    function fillText(node) {
+      if (node.type === 'text') node.value = fillCertificatePrices(node.value, lang);
+      for (const child of node.children ?? []) fillText(child);
+    }
+    fillText(tree);
+  };
+}
+
+// The discovery index in public/ remains editable by the existing GEO workflow.
+// Add the catalogue data to the published copy after Astro copies static assets.
+const certificatePricesDiscovery = {
+  name: 'certificate-prices-discovery',
+  hooks: {
+    'astro:build:done': async ({ dir }) => {
+      const output = new URL('llms.txt', dir);
+      const index = await readFile(output, 'utf8');
+      const offers = Object.entries(certificatePlans).map(
+        ([key, { label, price }]) => `- ${label.es}: $${price.toFixed(2)}${key === 'sevenDays' ? `. ${sevenDayRestriction}` : ''}`,
+      );
+      const prices = [
+        `- Precios con IVA incluido al ${formatCertificatePricesDate('es')}:`,
+        ...offers,
+      ].join('\n');
+      await writeFile(output, index.replace('<!-- certificate-prices -->', prices));
+    },
+  },
+};
 
 export default defineConfig({
   site: 'https://firmar.ec',
@@ -71,7 +119,9 @@ export default defineConfig({
     routing: { prefixDefaultLocale: false },
     // No fallback — pages/en/index.astro serves EN home; pages/en/*.astro have explicit EN content
   },
+  markdown: { remarkPlugins: [remarkCertificatePrices] },
   integrations: [
+    certificatePricesDiscovery,
     UnoCSS({ injectReset: '@styles/reset.css' }),
     svelte({ extensions: ['.svelte'] }),
     sitemap({

@@ -67,7 +67,7 @@ This comparison is independent and reorders nothing out of self-interest, but it
 worth saying plainly: we also sell certificates. At
 [tienda.firmar.ec](https://tienda.firmar.ec/precios?utm_source=landing&utm_medium=issuers-en) we issue
 UANATACA · Namirial `.p12` certificates fully online, and the published price
-**already includes VAT** (USD 23.60 for one year). The table above explicitly
+**already includes VAT** (USD {{oneYear}} for one year). The table above explicitly
 identifies the tax basis for each row.
 
 ## Compatibility with firmar.ec

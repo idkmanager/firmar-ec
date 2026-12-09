@@ -1,5 +1,6 @@
 ---
 import { getEntry, render } from 'astro:content';
+import ArticleStoreCta from '../components/ArticleStoreCta.astro';
 import ArticleSeo from '../layouts/ArticleSeo.astro';
 import { howTo } from '../lib/jsonld.ts';
 
@@ -47,5 +48,6 @@ const articleProps = {
 ---
 <ArticleSeo {...articleProps}>
   <Content />
+  <ArticleStoreCta topic="renew" position="tool" />
   <script type="application/ld+json" set:html={JSON.stringify(howToData)}></script>
 </ArticleSeo>
