@@ -75,6 +75,7 @@ import CertHelp from '../ui/firma/CertHelp.svelte';
 import DownloadResult from '../ui/firma/DownloadResult.svelte';
 import DropP12 from '../ui/firma/DropP12.svelte';
 import ExistingSignaturesPanel from '../ui/firma/ExistingSignaturesPanel.svelte';
+import ExpiryReminder from '../ui/firma/ExpiryReminder.svelte';
 import PdfPreview from '../ui/firma/PdfPreview.svelte';
 import PinInput from '../ui/firma/PinInput.svelte';
 import SignSummary from '../ui/firma/SignSummary.svelte';
@@ -128,6 +129,7 @@ interface UiError {
   bodyKey: UIKey;
   /** Date for {date} interp. */
   dateInterp?: string;
+  signerValidUntil?: Date;
   /** Raw code for telemetry. */
   code?: string;
 }
@@ -245,6 +247,7 @@ let lugar = $state<string>('');
 let signing = $state<boolean>(false);
 let signStage = $state<SignProgressStage | null>(null);
 let signedPdf = $state<Uint8Array | null>(null);
+let lastSignerValidUntil = $state<Date | null>(null);
 let lastTimestamp = $state<TimestampMeta | null>(null);
 let lastLtv = $state<LtvMeta | null>(null);
 // F1 — chain-completeness signal from the AIA fallback (see DownloadResult.svelte).
@@ -679,6 +682,7 @@ async function onPinSubmit(): Promise<void> {
         titleKey: 'firmar.error.cert_expired.title',
         bodyKey: 'firmar.error.cert_expired.body',
         dateInterp: parsed.signingCert.notAfter.toLocaleDateString(),
+        signerValidUntil: parsed.signingCert.notAfter,
         code: 'cert_expired',
       };
       pfxParsed = null;
@@ -690,6 +694,7 @@ async function onPinSubmit(): Promise<void> {
         titleKey: 'firmar.error.cert_not_yet_valid.title',
         bodyKey: 'firmar.error.cert_not_yet_valid.body',
         dateInterp: parsed.signingCert.notBefore.toLocaleDateString(),
+        signerValidUntil: parsed.signingCert.notAfter,
         code: 'cert_not_yet_valid',
       };
       pfxParsed = null;
@@ -744,6 +749,7 @@ async function onPinSubmit(): Promise<void> {
 // ── Step 6 — Sign ────────────────────────────────────────────────────
 async function onSignNow(): Promise<void> {
   if (!pdf || !pfx || !pin || !boxPos || signing) return;
+  const expiry = signerValidUntil;
   signing = true;
   signStage = null;
   uiError = null;
@@ -800,6 +806,8 @@ async function onSignNow(): Promise<void> {
     // F1 — capture chain-completeness for the soft warning in step 7.
     lastChainComplete = result.chainComplete;
     lastMissingIssuerDn = result.missingIssuerDn ?? null;
+    // The result only needs the expiry date after the parsed certificate is cleared.
+    lastSignerValidUntil = expiry;
     // Wipe sensitive in-memory refs ASAP.
     pin = '';
     pfxParsed = null;
@@ -976,6 +984,7 @@ function onSignAgain(): void {
   signing = false;
   signStage = null;
   signedPdf = null;
+  lastSignerValidUntil = null;
   lastTimestamp = null;
   lastLtv = null;
   lastChainComplete = null;
@@ -1124,6 +1133,11 @@ function bodyText(err: UiError): string {
           </p>
           {#if uiError.code}
             <p class="mt-2 text-xs font-mono text-ink-500">code: {uiError.code}</p>
+          {/if}
+          {#if uiError.signerValidUntil}
+            <div class="mt-3">
+              <ExpiryReminder expiry={uiError.signerValidUntil} />
+            </div>
           {/if}
         </div>
         <button
@@ -1360,9 +1374,12 @@ function bodyText(err: UiError): string {
           </div>
         {/if}
         {#if signerValidUntil}
-          <p class="text-xs text-ink-500">
-            {tp('firmar.step6.signer_issued_by', { issuer: signerIssuer || '—' })} · {tp('firmar.step6.signer_valid_until', { date: signerValidUntil.toLocaleDateString() })}
-          </p>
+          <div class="flex flex-wrap items-center gap-3">
+            <p class="text-xs text-ink-500">
+              {tp('firmar.step6.signer_issued_by', { issuer: signerIssuer || '—' })} · {tp('firmar.step6.signer_valid_until', { date: signerValidUntil.toLocaleDateString() })}
+            </p>
+            <ExpiryReminder expiry={signerValidUntil} />
+          </div>
         {/if}
       </div>
     {:else if currentStep === 6 && signedPdf && pdf}
@@ -1383,7 +1400,7 @@ function bodyText(err: UiError): string {
         onsignagain={onSignAgain}
         handoffMode={handoffMode}
         handoffCallbackUrl={handoffCallbackUrl}
-        signerValidUntil={signerValidUntil}
+        signerValidUntil={lastSignerValidUntil}
       />
     {/if}
   {/snippet}

@@ -1,5 +1,9 @@
 # PWA changelog
 
+## 0.29.2 — 2026-12-09
+
+- «Recordármelo» descarga un calendario de renovación generado en el dispositivo cuando se conoce el vencimiento del certificado. El evento se programa 30 días antes de vencer o para mañana si esa fecha ya pasó.
+
 ## 0.29.1 — 2026-10-22
 
 - QR de la estampa: el cargo (`2.5.4.12`) y el identificador de la organización (`2.5.4.97`) del DN del certificado salen ahora
