@@ -26,6 +26,7 @@ import {
 } from '../../lib/inboxStore.ts';
 import { storeLink } from '../../lib/storeLink.ts';
 import Button from '../Button.svelte';
+import ExpiryReminder from './ExpiryReminder.svelte';
 import LtvBadge from './LtvBadge.svelte';
 import TimestampBadge from './TimestampBadge.svelte';
 import { ltvBadgeFromMeta } from './ltv-badge-data.js';
@@ -67,6 +68,7 @@ interface Props {
   /**
    * Caducidad (notAfter) del certificado que firmó. Cuando está por vencer
    * (≤30 días) o vencido, se ofrece renovar en la tienda (cross-sell firma→tienda).
+   * El recordatorio de calendario está disponible en cuanto se conoce la fecha.
    */
   signerValidUntil?: Date | null;
   /**
@@ -731,6 +733,19 @@ async function onHandoffSend(): Promise<void> {
         <span class="i-lucide-arrow-up-right text-base" aria-hidden="true"></span>
       </a>
     </section>
+  {/if}
+
+  {#if signerValidUntil}
+    <div class="mt-4">
+      {#if !showRenew}
+        <p class="mb-2 text-sm text-ink-600 dark:text-ink-300">
+          {lang === 'es'
+            ? `Tu certificado vence el ${validUntilLabel}.`
+            : `Your certificate expires on ${validUntilLabel}.`}
+        </p>
+      {/if}
+      <ExpiryReminder expiry={signerValidUntil} />
+    </div>
   {/if}
 
   <p class="mt-10 text-xs text-ink-500 dark:text-ink-500">
