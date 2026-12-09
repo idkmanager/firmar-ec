@@ -50,6 +50,12 @@
 - [ECIs acreditadas por ARCOTEL — Comparativa 2026](https://firmar.ec/comparativa-emisores-ecuador/): lista oficial de las 17+ Entidades de Certificación, tipo de cert emitido, vigencia, sitio oficial y precio referencial.
 - [Precios de firma electrónica en Ecuador 2026](https://firmar.ec/precios/): tabla comparativa de precios por ECI, qué incluye, guía de elección por caso de uso.
 
+## Dónde comprar el certificado
+
+- [Tienda de certificados firmar.ec](https://tienda.firmar.ec): compra en línea de certificados .p12.
+<!-- certificate-prices -->
+- [Precios y qué revisar antes de pagar](https://firmar.ec/precios/)
+
 ## Comparativas
 
 - [firmar.ec vs Adobe Sign](https://firmar.ec/comparativos/adobe-sign/): privacy, precio, validez legal Ecuador.

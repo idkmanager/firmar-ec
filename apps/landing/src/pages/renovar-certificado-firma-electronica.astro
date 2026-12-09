@@ -1,5 +1,7 @@
 ---
 import { getEntry, render } from 'astro:content';
+import ArticleStoreCta from '../components/ArticleStoreCta.astro';
+import { certificatePlans } from '../data/certificate-prices.ts';
 import ArticleSeo from '../layouts/ArticleSeo.astro';
 
 const entry = await getEntry('pages', 'es/renovar-certificado-firma-electronica');
@@ -8,7 +10,7 @@ const { Content } = await render(entry);
 const data = entry.data;
 
 const articleProps = {
-  title: data.title,
+  title: `Renovar firma electrónica en Ecuador: en línea, desde $${certificatePlans.oneYear.price.toFixed(2)}`,
   description: data.description,
   routeKey: 'renovar-certificado',
   h1: data.h1 ?? data.title,
@@ -19,5 +21,6 @@ const articleProps = {
 };
 ---
 <ArticleSeo {...articleProps}>
+  <ArticleStoreCta slot="header-action" topic="renew" position="top" />
   <Content />
 </ArticleSeo>

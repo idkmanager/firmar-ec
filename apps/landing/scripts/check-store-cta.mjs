@@ -25,7 +25,6 @@ const ROUTES = [
   { route: 'en/sign-documents-online', destination: '/' },
   { route: 'verificar-firma-pdf', destination: '/' },
   { route: 'en/verify-pdf-signature', destination: '/' },
-  { route: 'precios', destination: '/precios' },
   { route: 'en/pricing', destination: '/precios' },
 ];
 

@@ -1,0 +1,30 @@
+---
+import { certificatePlans, sevenDayRestriction } from '../data/certificate-prices.ts';
+import { storeCtaLink } from '../lib/store-cta.ts';
+import { storeCampaign } from '../lib/store.ts';
+
+const campaign = storeCampaign(Astro.url.pathname);
+---
+<div class="my-4">
+  <ul class="m-0 flex list-none flex-col gap-2 p-0 sm:flex-row sm:flex-wrap">
+    {Object.entries(certificatePlans).map(([key, { label, price, productId }]) => (
+      <li>
+        <a
+          href={storeCtaLink({ productId, campaign, content: 'top' })}
+          aria-describedby={key === 'sevenDays' ? 'seven-day-restriction' : undefined}
+          class:list={[
+            'inline-flex min-h-11 w-full items-center justify-center rounded-md border px-4 py-2 text-sm font-semibold focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2 sm:w-auto',
+            key === 'oneYear'
+              ? 'border-brand-500 bg-brand-500 text-white hover:bg-brand-600'
+              : 'border-ink-300 text-ink-900 hover:border-brand-500 dark:border-ink-700 dark:text-ink-100',
+          ]}
+        >
+          Comprar {label.es} · {`$${price.toFixed(2)}`}
+        </a>
+      </li>
+    ))}
+  </ul>
+  <p id="seven-day-restriction" class="mt-2 text-sm text-ink-600 dark:text-ink-400">
+    <strong>7 días:</strong> {sevenDayRestriction}
+  </p>
+</div>

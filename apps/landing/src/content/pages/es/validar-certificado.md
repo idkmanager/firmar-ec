@@ -12,8 +12,6 @@ related:
   - { title: "Cómo obtener un certificado", href: "/como-obtener-certificado-firma-electronica/" }
 ---
 
-> **¿Cómo sabes si tu certificado electrónico `.p12` es válido?** Súbelo a [app.firmar.ec/validar-certificado](https://app.firmar.ec/#/validar-certificado), ingresa su contraseña y verás en segundos el **titular**, la **cédula/RUC**, la **entidad emisora (ACE)**, las **fechas de vigencia** y si la cadena **encadena a una raíz acreditada por ARCOTEL**. Es gratis, ocurre **en tu navegador** y tu llave privada nunca se sube a ningún servidor.
-
 ## ¿Qué comprueba la validación?
 
 Al validar un certificado `.p12` / `.pfx`, firmar.ec te muestra:

@@ -1,13 +1,13 @@
 ---
 import { getLangFromUrl, localizedUrl, useTranslations } from '../i18n/utils.ts';
-import { storeLink } from '../lib/store.ts';
+import { storeCampaign, storeLink } from '../lib/store.ts';
 import LangSwitch from './LangSwitch.astro';
 import ThemeToggle from './ThemeToggle.svelte';
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 const home = localizedUrl('home', lang);
-const buyUrl = storeLink('header');
+const buyUrl = storeLink('header', storeCampaign(Astro.url.pathname));
 
 // Single source of truth for the nav links so desktop + mobile never drift.
 const navKeys = ['firmar', 'verificar', 'seguridad', 'faq', 'acerca', 'patrocinar'] as const;

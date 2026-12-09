@@ -28,6 +28,10 @@ const {
   faq = [],
 } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
+const articleDate = new Intl.DateTimeFormat(lang === 'es' ? 'es-EC' : 'en-US', {
+  dateStyle: 'long',
+  timeZone: 'UTC',
+});
 
 const fullCrumbs = [
   {
@@ -55,12 +59,13 @@ const jsonld = [
     <BreadcrumbList items={fullCrumbs} />
     <header class="mt-4 mb-8 not-prose">
       <h1 class="font-display text-[clamp(2rem,1.2rem+4vw,4rem)] font-bold leading-[1.05] tracking-[-0.02em] mb-3">{h1}</h1>
+      <slot name="after-title" />
       <p class="text-ink-500 dark:text-ink-400 text-lg">{description}</p>
       <p class="mt-4 text-sm text-ink-500 dark:text-ink-400">
         <span>{lang === 'es' ? 'Por' : 'By'} <a class="text-ink-700 dark:text-ink-300 font-medium hover:text-brand-500" href={SITE.operatorUrl}>{lang === 'es' ? 'Equipo IDK Manager' : 'IDK Manager Team'}</a> · </span>
-        <time datetime={datePublished}>{new Date(datePublished).toLocaleDateString(lang === 'es' ? 'es-EC' : 'en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</time>
+        <time datetime={datePublished}>{articleDate.format(new Date(datePublished))}</time>
         {dateModified && dateModified !== datePublished && (
-          <span> · {lang === 'es' ? 'actualizado' : 'updated'} <time datetime={dateModified}>{new Date(dateModified).toLocaleDateString(lang === 'es' ? 'es-EC' : 'en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</time></span>
+          <span> · {lang === 'es' ? 'actualizado' : 'updated'} <time datetime={dateModified}>{articleDate.format(new Date(dateModified))}</time></span>
         )}
       </p>
       <slot name="header-action" />

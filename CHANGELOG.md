@@ -1,3 +1,9 @@
+## Landing 0.7.14 — 2026-12-09
+
+- Centraliza los precios de la tienda y su fecha de consulta en la tabla, los metadatos, los datos estructurados y el índice publicado en `/llms.txt`.
+- Añade opciones de compra por vigencia, accesos de renovación desde las guías y atribución por página en los enlaces de la tienda y del pie.
+- Comprueba los precios, las opciones de compra y la atribución sobre el HTML generado por el build.
+
 ## Landing 0.7.13 — 2026-12-07
 
 - Two store calls to action on each of the three pages with the most search traffic (sign online, verify PDF, prices; ES and EN): one near the top and one next to the tool. Links come from `lib/store-cta.ts` with `utm_source=landing`, `utm_medium=cta`, `utm_campaign=<page slug>` and `utm_content=top|tool`, so the store can tell which page and position lead to a purchase. The existing store links in the prices table stay as they were.
