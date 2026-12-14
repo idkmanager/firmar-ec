@@ -8,7 +8,13 @@ const staticPages = Object.keys(import.meta.glob('../pages/**/*.astro'));
 const knownRoutes = new Set(
   staticPages
     .filter((path) => !path.includes('['))
-    .map((path) => `${path.replace('../pages', '').replace(/\.astro$/, '').replace(/\/index$/, '')}/`),
+    .map(
+      (path) =>
+        `${path
+          .replace('../pages', '')
+          .replace(/\.astro$/, '')
+          .replace(/\/index$/, '')}/`,
+    ),
 );
 const answers = await getCollection('respuestas');
 for (const answer of answers) knownRoutes.add(`/respuestas/${answer.id}/`);

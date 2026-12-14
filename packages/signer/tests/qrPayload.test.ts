@@ -160,7 +160,9 @@ describe('subjectDnFromDer: atributos con nombre legible (cargo e identificador 
     cert.setSubject(subject);
     cert.setIssuer(subject);
     cert.sign(keys.privateKey, forge.md.sha256.create());
-    const der = Uint8Array.from(Buffer.from(forge.asn1.toDer(forge.pki.certificateToAsn1(cert)).getBytes(), 'binary'));
+    const der = Uint8Array.from(
+      Buffer.from(forge.asn1.toDer(forge.pki.certificateToAsn1(cert)).getBytes(), 'binary'),
+    );
     expect(subjectDnFromDer(der)).toBe(
       'C=EC, O=EMPRESA EJEMPLO S.A.S., title=GERENTE GENERAL, SN=APELLIDO PRUEBA, GN=NOMBRE, SERIALNUMBER=IDCEC-0000000000, CN=NOMBRE APELLIDO PRUEBA, organizationIdentifier=VATEC-0000000000001',
     );
