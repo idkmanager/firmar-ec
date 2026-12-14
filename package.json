@@ -40,8 +40,42 @@
   },
   "pnpm": {
     "overrides": {
-      "undici": ">=6.24.0",
-      "devalue": ">=5.8.1"
+      "undici": "^8.12.2",
+      "devalue": "^5.9.3",
+      "brace-expansion@^2": "^2.1.6",
+      "brace-expansion@^5": "^5.0.11",
+      "browserslist": "^4.28.7",
+      "cross-spawn@^7": "^7.1.1",
+      "effect@^3": "^3.22.1",
+      "fast-uri@^3": "^3.1.7",
+      "find-my-way@^9": "^9.7.0",
+      "follow-redirects": "^1.16.2",
+      "form-data@^4": "^4.0.6",
+      "js-yaml@^4": "^4.3.2",
+      "nanoid@^3": "^3.3.18",
+      "postcss@^8": "^8.5.18",
+      "smol-toml": "^1.7.1",
+      "source-map-js": "^1.2.2",
+      "svgo@^4": "^4.1.0",
+      "tmp": "^0.2.6",
+      "vite@^6": "^6.4.4",
+      "ws@^8": "^8.23.0"
+    },
+    "auditConfig": {
+      "ignoreGhsas": [
+        "GHSA-26w7-cxv4-gfx2",
+        "GHSA-2pvr-wf23-7pc7",
+        "GHSA-8hv8-536x-4wqp",
+        "GHSA-f88m-g3jw-g9cj",
+        "GHSA-rgj7-g3m4-5g8c",
+        "GHSA-wq5f-xc86-pv6w",
+        "GHSA-5xrq-8626-4rwp",
+        "GHSA-5gmw-xhrv-c9v3",
+        "GHSA-85c8-ppgw-ccpr",
+        "GHSA-587h-7wmj-h5pm",
+        "GHSA-ggr8-5vv4-36mx",
+        "GHSA-mrhx-c7xc-m3w5"
+      ]
     }
   }
 }

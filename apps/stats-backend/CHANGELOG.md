@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.2 — 2026-12-14
+
+- fastify 5.12.2 y zod 4.6.6 por parches de seguridad. Sin cambios de comportamiento.
+
 ## 0.2.1 — 2026-09-10
 
 - HTTP event requests now have separate 100/minute allowances per recognized event type and effective Fastify IP. Invalid types share a single bounded bucket. Reads keep their existing general allowance.

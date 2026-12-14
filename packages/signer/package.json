@@ -1,6 +1,6 @@
 {
   "name": "@firma-ec/signer",
-  "version": "0.13.1",
+  "version": "0.13.2",
   "private": true,
   "type": "module",
   "main": "./src/index.ts",
@@ -23,7 +23,7 @@
     "@signpdf/signpdf": "^3.3.0",
     "@signpdf/utils": "^3.3.0",
     "asn1js": "^3.0.6",
-    "node-forge": "^1.4.0",
+    "node-forge": "^1.4.1",
     "pdf-lib": "^1.17.1",
     "pkijs": "^3.2.5",
     "qrcode": "^1.5.4"

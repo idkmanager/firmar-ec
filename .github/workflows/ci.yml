@@ -58,6 +58,10 @@ jobs:
         run: pnpm deadcode
         continue-on-error: true
 
+      # Bloqueante. Las GHSA de pnpm.auditConfig.ignoreGhsas (package.json) solo se cierran con
+      # versiones mayores: astro 6/7 y sharp 0.35 (build de la landing), vitest 3, tinypool 2 y vite 5
+      # (solo pruebas), zod 3 (knip, @astrojs/sitemap) y deepmerge-ts 8 (prisma CLI). Cualquier
+      # aviso nuevo sigue bloqueando. atajo: lista cerrada de 12; vaciarla al migrar astro y vitest.
       - name: Audit
         run: pnpm audit --audit-level=high
         continue-on-error: false
