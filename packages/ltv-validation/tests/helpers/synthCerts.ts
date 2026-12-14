@@ -352,7 +352,10 @@ export function makeDelegateCert(
   ];
   const ekuExt: Record<string, unknown> = { name: 'extKeyUsage' };
   if (opts?.withOcspEku) ekuExt['1.3.6.1.5.5.7.3.9'] = true;
-  else ekuExt['1.3.6.1.5.5.7.3.1'] = true; // id-kp-serverAuth — present but NOT OCSPSigning
+  // id-kp-serverAuth — present but NOT OCSPSigning. By forge NAME: forge maps a
+  // dotted key it knows back to its name and node-forge >=1.4.1 rejects that as
+  // an OID (older versions silently encoded garbage bytes instead of serverAuth).
+  else ekuExt.serverAuth = true;
   exts.push(ekuExt as unknown as forge.pki.CertificateExtension);
   cert.setExtensions(exts);
   cert.sign(pair.caKey, forge.md.sha256.create());
