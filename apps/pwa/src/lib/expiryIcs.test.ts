@@ -91,5 +91,7 @@ it('serializes only the expiry date from the certificate and includes a display 
 it('keeps the serializer free of network and storage APIs', () => {
   const source = readFileSync(new URL('./expiryIcs.ts', import.meta.url), 'utf8');
 
-  expect(source).not.toMatch(/\b(fetch|XMLHttpRequest|sendBeacon|localStorage|sessionStorage|indexedDB)\b|document\s*\.\s*cookie/i);
+  expect(source).not.toMatch(
+    /\b(fetch|XMLHttpRequest|sendBeacon|localStorage|sessionStorage|indexedDB)\b|document\s*\.\s*cookie/i,
+  );
 });

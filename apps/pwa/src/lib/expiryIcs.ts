@@ -47,22 +47,26 @@ export function buildExpiryIcs(expiry: Date, now: Date, uid: string): string {
   const summary = escapeIcsText(SUMMARY);
   const description = escapeIcsText(`Vencimiento: ${localDate(expiry, '-')}\n${RENEW_URL}`);
 
-  return [
-    'BEGIN:VCALENDAR',
-    'VERSION:2.0',
-    'PRODID:-//Firmar EC//Recordatorio de renovación//ES',
-    'BEGIN:VEVENT',
-    `UID:${escapeIcsText(uid)}`,
-    `DTSTAMP:${timestamp}`,
-    `DTSTART;VALUE=DATE:${start}`,
-    `SUMMARY:${summary}`,
-    `DESCRIPTION:${description}`,
-    'BEGIN:VALARM',
-    'ACTION:DISPLAY',
-    'TRIGGER:-P1D',
-    `DESCRIPTION:${summary}`,
-    'END:VALARM',
-    'END:VEVENT',
-    'END:VCALENDAR',
-  ].map(foldIcsLine).join(CRLF) + CRLF;
+  return (
+    [
+      'BEGIN:VCALENDAR',
+      'VERSION:2.0',
+      'PRODID:-//Firmar EC//Recordatorio de renovación//ES',
+      'BEGIN:VEVENT',
+      `UID:${escapeIcsText(uid)}`,
+      `DTSTAMP:${timestamp}`,
+      `DTSTART;VALUE=DATE:${start}`,
+      `SUMMARY:${summary}`,
+      `DESCRIPTION:${description}`,
+      'BEGIN:VALARM',
+      'ACTION:DISPLAY',
+      'TRIGGER:-P1D',
+      `DESCRIPTION:${summary}`,
+      'END:VALARM',
+      'END:VEVENT',
+      'END:VCALENDAR',
+    ]
+      .map(foldIcsLine)
+      .join(CRLF) + CRLF
+  );
 }

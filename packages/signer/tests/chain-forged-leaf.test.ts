@@ -267,7 +267,7 @@ describe('chain validation checks the SIGNER, not the last pooled cert', () => {
       expect(s.status, `${s.signer?.cert.subject.cn}: ${JSON.stringify(s.warnings)}`).toBe('valid');
       expect(s.signer?.matchedRootSlug).toBe('synth-root');
     }
-  });
+  }, 60000); // dos cadenas de CA + varias firmas RSA: ~11-14 s en CI, el default de 5 s las cortaba
 
   it('multi-signature: leaf-only signer rescued ONLY by the intermediate its sibling embedded → both valid', async () => {
     const { root, interA } = buildPki();
@@ -289,7 +289,7 @@ describe('chain validation checks the SIGNER, not the last pooled cert', () => {
     for (const s of r.signatures) {
       expect(s.status, `${s.signer?.cert.subject.cn}: ${JSON.stringify(s.warnings)}`).toBe('valid');
     }
-  });
+  }, 60000); // dos cadenas de CA + varias firmas RSA: ~11-14 s en CI, el default de 5 s las cortaba
 });
 
 describe('chain validity time is not taken on the signer’s word', () => {
