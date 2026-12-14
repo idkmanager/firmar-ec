@@ -1,3 +1,7 @@
+## Landing 0.7.15 — 2026-12-14
+
+- 301 en el Caddyfile para 24 rutas mal escritas (con y sin barra final) que Google mostraba y que daban 404 (por ejemplo `/firmar-documentos-en-en-linea/`, con 616 impresiones y 27 clics entre ago-2025 y dic-2026). Cada una va en un solo salto a la página correcta; `/verify` va a la PWA como `/verificar`. Las rutas reales y las desconocidas no cambian.
+
 ## Landing 0.7.14 — 2026-12-09
 
 - Centraliza los precios de la tienda y su fecha de consulta en la tabla, los metadatos, los datos estructurados y el índice publicado en `/llms.txt`.

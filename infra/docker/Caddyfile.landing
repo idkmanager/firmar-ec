@@ -76,6 +76,36 @@
   redir /en/firma-electronica-ecuador /en/electronic-signature-ecuador/ permanent
   redir /en/firma-electronica-ecuador/ /en/electronic-signature-ecuador/ permanent
 
+  # URLs mal escritas que Google muestra en resultados y que daban 404
+  # (Search Analytics ago-2025 a dic-2026; /firmar-documentos-en-en-linea/
+  # sola: 616 impresiones y 27 clics). Cada una va a la página que quiso
+  # decir, en un solo salto. Added landing 0.7.15 (2026-12-14).
+  @typo_firmar_en_linea path /firmar-documentos-en-en-linea /firmar-documentos-en-en-linea/ /firmar-documentos-en-en-en-linea /firmar-documentos-en-en-en-linea/ /firmar-documents-en-linea /firmar-documents-en-linea/ /firmar-en-linea /firmar-en-linea/ /firmar-net-en-linea /firmar-net-en-linea/ /firmar-documentos-en-lealtar /firmar-documentos-en-lealtar/ /firmar-docuementos-en-linea /firmar-docuementos-en-linea/ /firmar-doctos-en-linea /firmar-doctos-en-linea/ /firmar-documentos-en-en-ecuador /firmar-documentos-en-en-ecuador/ /firmar-documentos-en-line%C3%A1 /firmar-documentos-en-line%C3%A1/
+  redir @typo_firmar_en_linea /firmar-documentos-en-linea/ permanent
+  @typo_lote path /firmar-lote /firmar-lote/ /firmar-varios-pdf-a-lote /firmar-varios-pdf-a-lote/
+  redir @typo_lote /firmar-varios-pdf-a-la-vez/ permanent
+  @typo_verificar path /validar-firma-pdf /validar-firma-pdf/
+  redir @typo_verificar /verificar-firma-pdf/ permanent
+  redir /verify https://app.firmar.ec/#/verificar permanent
+  @typo_renovar path /renovar-certificado-electronico /renovar-certificado-electronico/
+  redir @typo_renovar /renovar-certificado-firma-electronica/ permanent
+  @typo_programa path /respuestas/programa-gruis-sirve-firmar-documentos-ecuador /respuestas/programa-gruis-sirve-firmar-documentos-ecuador/
+  redir @typo_programa /respuestas/programa-gratuito-sirve-firmar-documentos-ecuador/ permanent
+  @typo_que_es path /que-es-firma-electr%C3%B3nica /que-es-firma-electr%C3%B3nica/
+  redir @typo_que_es /que-es-firma-electronica/ permanent
+  @typo_vs path /firma-electr%C3%B3nica-vs-firma-digital /firma-electr%C3%B3nica-vs-firma-digital/
+  redir @typo_vs /firma-electronica-vs-firma-digital/ permanent
+  @typo_empresas path /firma-empresas /firma-empresas/ /firma-electronica-pes-empresas /firma-electronica-pes-empresas/
+  redir @typo_empresas /firma-electronica-para-empresas/ permanent
+  @typo_guia path /firma-electronica-en-ecuador /firma-electronica-en-ecuador/ /firma-ecuador /firma-ecuador/
+  redir @typo_guia /firma-electronica-ecuador/ permanent
+  @typo_obtener path /como-conseguir-firma-electronica-en-ecuador /como-conseguir-firma-electronica-en-ecuador/
+  redir @typo_obtener /como-obtener-certificado-firma-electronica/ permanent
+  @typo_uanataca path /como-firmar-com-certificado-uanataca /como-firmar-com-certificado-uanataca/
+  redir @typo_uanataca /como-firmar-con-certificado-uanataca/ permanent
+  @typo_alternativa path /alternativa-firmar-ec /alternativa-firmar-ec/
+  redir @typo_alternativa /alternativa-firmaec/ permanent
+
   handle_errors {
     respond "{err.status_code}" {err.status_code}
   }
