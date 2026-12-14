@@ -491,6 +491,11 @@ export async function parsePfx(pfxBytes: Uint8Array, pin: string): Promise<Parse
       break;
     } catch (cause) {
       const msg = cause instanceof Error ? cause.message : String(cause);
+      // An out-of-range MAC iteration count (node-forge >=1.4.1: "< 1" or above
+      // pbe.maxIterations) also starts "PKCS#12 MAC" but no PIN can fix it.
+      if (/iteration count/i.test(msg)) {
+        throw new SignerError('pfx_unsupported_algo', `Unsupported PFX MAC: ${msg}`, cause);
+      }
       // Only a MAC/password failure is worth retrying with another normalisation
       // form — a structural or cipher error will fail identically for every PIN.
       if (/MAC could not be verified|Invalid password|PKCS#12 MAC|integrity/i.test(msg)) {

@@ -827,7 +827,8 @@ async function startSigning(): Promise<void> {
     if (
       code === 'pin_invalid' ||
       code === 'bad_pin' ||
-      /MAC could not be verified|Invalid password|PKCS#12 MAC|integrity/i.test(message)
+      (/MAC could not be verified|Invalid password|PKCS#12 MAC|integrity/i.test(message) &&
+        !/iteration count/i.test(message))
     ) {
       pinError = t('lote.error.bad_pin');
     } else if (e instanceof BatchZipCapacityError) {
