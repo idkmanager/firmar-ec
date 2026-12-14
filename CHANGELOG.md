@@ -1,3 +1,8 @@
+## Landing 0.7.16 — 2026-12-14
+
+- Contraste: el «.ec» del logo de la cabecera pasa a `#A0640F` en tema claro (4,6:1 sobre el fondo; antes 2,96:1) y conserva `#C9821E` en oscuro. La etiqueta «500» de la página de error usa un rojo más claro en tema oscuro (5,5:1).
+- Lighthouse CI mide la web sin Microsoft Clarity (`PUBLIC_CLARITY_ID` vacío solo en ese build) y con una copia fija de `/api/stats`, que en producción sirve el Worker. Clarity sigue activo en producción.
+
 ## Landing 0.7.15 — 2026-12-14
 
 - 301 en el Caddyfile para 24 rutas mal escritas (con y sin barra final) que Google mostraba y que daban 404 (por ejemplo `/firmar-documentos-en-en-linea/`, con 616 impresiones y 27 clics entre ago-2025 y dic-2026). Cada una va en un solo salto a la página correcta; `/verify` va a la PWA como `/verificar`. Las rutas reales y las desconocidas no cambian.

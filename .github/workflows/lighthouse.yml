@@ -19,8 +19,20 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: 'pnpm' }
       - run: pnpm install --frozen-lockfile
+      # Clarity va apagado (PUBLIC_CLARITY_ID vacío) solo en esta medición: sus cookies de
+      # terceros y avisos del inspector restaban «buenas prácticas» en todas las páginas y
+      # tapaban cualquier regresión propia. Clarity sigue activo en producción (0.7.11).
       - name: Build landing
         run: pnpm --filter @firma-ec/landing build
+        env:
+          PUBLIC_CLARITY_ID: ''
+      # En producción /api/stats lo sirve el Worker del borde; el servidor estático de LHCI
+      # no lo tiene y el 404 contaba como error de consola en la home. Copia fija con la
+      # misma forma que la respuesta real (cifras sintéticas).
+      - name: Stats fixture for the static server
+        run: |
+          mkdir -p apps/landing/dist/api
+          printf '%s' '{"pdfsSigned":1000,"signaturesVerified":500,"certificatesValidated":100,"certificatesIssued":null}' > apps/landing/dist/api/stats
       - name: Run Lighthouse CI
         run: npx --yes @lhci/cli@0.14.x autorun
         env:
