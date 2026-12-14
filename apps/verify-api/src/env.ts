@@ -121,8 +121,9 @@ const envSchema = z.object({
    * How Fastify derives the client IP. `false` (default) trusts only the socket.
    * NEVER set this to `true` behind a proxy: that trusts the whole
    * X-Forwarded-For chain and lets a caller forge its own IP, evading the
-   * limiter (the bug live in inbox-backend today). Behind a known edge, set the
-   * NUMBER OF HOPS (e.g. `1`) or a CIDR list — both are unforgeable. Leaving it
+   * limiter (the bug live in inbox-backend today). Behind a known edge, set its
+   * CIDR/IP list, which is unforgeable. A hop count (e.g. `1`) is rejected at
+   * startup: Fastify >=5.12 treats a number as "trust no proxy". Leaving it
    * `false` behind a proxy is also wrong: every user then shares ONE bucket.
    */
   TRUST_PROXY: z.string().default('false'),

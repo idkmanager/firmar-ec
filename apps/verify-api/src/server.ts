@@ -18,15 +18,20 @@ import { InProcessRunner, type VerifyRunner, WorkerRunner } from './services/ver
 /**
  * Parse the TRUST_PROXY setting into what Fastify expects.
  *
- * Accepts `false`, `true` (discouraged — see the call site), a hop COUNT, or a
- * comma-separated CIDR/IP list.
+ * Accepts `false`, `true` (discouraged — see the call site) or a
+ * comma-separated CIDR/IP list. A hop COUNT is rejected: since Fastify 5.12 a
+ * numeric value trusts NO proxy (the hop-count spoofing fix), so `1` would
+ * silently collapse every client behind the edge into one rate-limit bucket.
  */
-function parseTrustProxy(raw: string): boolean | number | string[] {
+export function parseTrustProxy(raw: string): boolean | string[] {
   const value = raw.trim();
   if (value === '' || value === 'false') return false;
   if (value === 'true') return true;
-  const hops = Number(value);
-  if (Number.isInteger(hops) && hops >= 0) return hops;
+  if (/^\d+$/.test(value)) {
+    throw new Error(
+      `TRUST_PROXY=${value}: hop counts are not supported (Fastify >=5.12 trusts no proxy for a number). Use the edge's CIDR/IP list instead.`,
+    );
+  }
   return value.split(',').map((entry) => entry.trim());
 }
 
