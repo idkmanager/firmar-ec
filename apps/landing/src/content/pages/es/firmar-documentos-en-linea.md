@@ -3,7 +3,7 @@ title: "Firmar documentos en línea con firma electrónica en Ecuador"
 description: "Firma documentos PDF en línea con tu certificado .p12 o .pfx en Ecuador. Herramienta gratis, pasos de firma, privacidad y requisitos para entregar tu PDF."
 lang: es
 datePublished: "2026-06-14"
-dateModified: "2026-09-16"
+dateModified: "2026-12-15"
 h1: "Firmar documentos en línea con firma electrónica en Ecuador"
 breadcrumbs:
   - { name: "Firmar documentos en línea", url: "https://firmar.ec/firmar-documentos-en-linea/" }
@@ -26,6 +26,10 @@ faq:
     answer: "No. En este flujo de firma, el PDF, el archivo .p12 o .pfx y su contraseña se procesan en el navegador. Las funciones de sello de tiempo o consulta del estado del certificado pueden necesitar conexiones externas."
   - question: "¿Puedo firmar desde el celular con un token USB?"
     answer: "El flujo web usa archivos .p12 o .pfx seleccionados desde tu dispositivo y no admite tokens USB. Para un token, consulta la aplicación y los controladores indicados por su emisor."
+  - question: "¿Necesito FirmaEC para firmar un documento?"
+    answer: "No. FirmaEC es la aplicación oficial del MINTEL y se instala; firmar.ec firma el mismo PDF en el navegador con tu certificado .p12 o .pfx. Las dos producen una firma PAdES con la misma validez legal si el certificado es de una ECI acreditada por ARCOTEL. Para comprobantes del SRI (XAdES) o un token USB sí necesitas FirmaEC u otro programa instalado."
+  - question: "¿Cómo pongo mi firma electrónica en un documento?"
+    answer: "Abre app.firmar.ec/firmar, carga el PDF, coloca el cuadro de firma donde quieras que se vea, elige tu archivo .p12 o .pfx, escribe su contraseña y descarga el PDF firmado. Si tu documento está en Word, expórtalo antes a PDF."
 ---
 
 **Puedes firmar documentos PDF en línea con tu firma electrónica en Ecuador usando un certificado `.p12` o `.pfx` y su contraseña.** firmar.ec permite hacerlo gratis desde el navegador de tu computadora o celular: seleccionas el PDF, cargas tu certificado y descargas el documento firmado. No necesitas instalar una aplicación de escritorio ni crear una cuenta.
@@ -69,6 +73,20 @@ Algunas operaciones sí pueden necesitar internet: cargar la aplicación, obtene
 El artículo 14 de la [Ley de Comercio Electrónico, Firmas Electrónicas y Mensajes de Datos, publicada por ARCOTEL](https://www.arcotel.gob.ec/wp-content/uploads/2015/12/ley-comercio-electronico-firmas-electronicas-y-mensaje-de-datos.pdf) reconoce efectos jurídicos equivalentes a la firma manuscrita. El artículo 15 establece requisitos de validez, entre ellos la vinculación con el titular y la posibilidad de comprobar su identidad e integridad.
 
 **Usar un firmador no garantiza por sí solo la aceptación de cualquier trámite.** Revisa el certificado, verifica la firma del PDF y confirma las exigencias de la entidad receptora. Encontrarás más contexto en [firma electrónica en Ecuador](/firma-electronica-ecuador/).
+
+## ¿Firmar en línea o con FirmaEC?
+
+FirmaEC es la aplicación oficial del MINTEL; firmar.ec es una herramienta web independiente. Las dos firman PDF en formato PAdES con tu certificado `.p12`, y la firma tiene la misma validez legal. Cambia lo que necesitas para empezar:
+
+| | firmar.ec | FirmaEC |
+|---|---|---|
+| Dónde funciona | En el navegador, también en el celular | Escritorio con Java; app móvil desde la tienda |
+| Instalación | Ninguna | Java JRE 8+ en escritorio; app en el celular |
+| Tamaño máximo por PDF | 50 MB | 4 MB en móvil · 512 MB en escritorio |
+| Comprobantes del SRI (XAdES) | No | Sí |
+| Token USB | No (usa el archivo `.p12`) | Sí |
+
+Límites de FirmaEC según su [registro de cambios oficial](https://www.firmadigital.gob.ec/registro-de-cambios-de-firmaecchangelog/) (consultado el 23 de agosto de 2026). Más detalle en [alternativa a FirmaEC](/alternativa-firmaec/).
 
 ## ¿Qué pagas al firmar?
 

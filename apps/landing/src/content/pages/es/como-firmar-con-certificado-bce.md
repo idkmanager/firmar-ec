@@ -3,7 +3,7 @@ title: "Cómo firmar un PDF con certificado del BCE"
 description: "Guía paso a paso para firmar un PDF con tu certificado del Banco Central del Ecuador desde el navegador, sin Java ni instalación. Funciona en móvil."
 lang: es
 datePublished: "2026-05-08"
-dateModified: "2026-08-23"
+dateModified: "2026-12-15"
 h1: "Cómo firmar un PDF con tu certificado del BCE"
 breadcrumbs:
   - { name: "Cómo firmar con certificado BCE", url: "https://firmar.ec/como-firmar-con-certificado-bce/" }
@@ -11,6 +11,13 @@ related:
   - { title: "Firma electrónica en Ecuador", href: "/firma-electronica-ecuador/" }
   - { title: "¿Qué es PAdES?", href: "/que-es-firma-pades/" }
   - { title: "FAQ", href: "/faq/" }
+faq:
+  - question: "¿Puedo firmar con el certificado del BCE sin instalar FirmaEC?"
+    answer: "Sí, si tienes el certificado en archivo .p12. Abre app.firmar.ec/firmar, carga el PDF, elige tu .p12, escribe la contraseña y descarga el PDF firmado. No necesitas Java ni instalar nada, también desde el celular. Si tu certificado está en un token USB, necesitas FirmaEC u otro programa instalado."
+  - question: "¿Qué hago si olvidé la contraseña de mi certificado del BCE?"
+    answer: "La contraseña no se puede recuperar. Debes solicitar un certificado nuevo a tu entidad emisora."
+  - question: "¿Es válida la firma hecha con el certificado del BCE en firmar.ec?"
+    answer: "Sí, mientras el certificado esté vigente y no revocado. firmar.ec produce una firma PAdES Baseline B-B (ETSI EN 319 142-1), la misma que generan otros firmadores compatibles."
 ---
 
 El **certificado del Banco Central del Ecuador (BCE)** es uno de los más usados en el país por personas naturales y jurídicas. Tradicionalmente requería **FirmaEC desktop** (con Java instalado y driver del token configurado). Esta guía muestra cómo firmar el mismo tipo de PDFs **sin instalar nada**, desde tu navegador, usando firmar.ec — incluso desde un celular.
