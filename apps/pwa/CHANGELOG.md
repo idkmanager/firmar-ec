@@ -1,5 +1,10 @@
 # PWA changelog
 
+## 0.29.3 — 2026-12-14
+
+- node-forge 1.4.1 y vite 6.4.4+ por parches de seguridad.
+- Firmar en lote: un .p12 con un número de iteraciones de MAC fuera de rango ya no se muestra como «PIN incorrecto».
+
 ## 0.29.2 — 2026-12-09
 
 - «Recordármelo» descarga un calendario de renovación generado en el dispositivo cuando se conoce el vencimiento del certificado. El evento se programa 30 días antes de vencer o para mañana si esa fecha ya pasó.

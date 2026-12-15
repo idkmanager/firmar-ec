@@ -1,6 +1,6 @@
 {
   "name": "@firma-ec/stats-backend",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "private": true,
   "type": "module",
   "description": "Public usage-stats backend for firmar.ec — Fastify + Prisma + Redis. Replaces the KV stats worker.",
@@ -20,11 +20,11 @@
     "@fastify/helmet": "^13.0.0",
     "@fastify/rate-limit": "^10.0.0",
     "@prisma/client": "^6.1.0",
-    "fastify": "^5.2.0",
+    "fastify": "^5.12.2",
     "fastify-plugin": "^5.1.0",
     "ioredis": "^5.4.1",
     "pino": "^9.5.0",
-    "zod": "^4.4.3"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@types/node": "^20.0.0",

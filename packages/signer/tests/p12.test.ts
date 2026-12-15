@@ -328,6 +328,36 @@ describe('parsePfx — error paths', () => {
     await expect(parsePfx(new Uint8Array(0), PIN)).rejects.toMatchObject({ code: 'pfx_corrupt' });
   });
 
+  // node-forge >=1.4.1 rejects a MAC iteration count < 1 or above
+  // pbe.maxIterations with a message that starts "PKCS#12 MAC". That is not a
+  // wrong PIN: retrying every PIN form and answering pin_invalid would send the
+  // person to re-type a PIN that is fine.
+  it.each([0, 2_000_000])(
+    'MAC iteration count %i → pfx_unsupported_algo, not pin_invalid',
+    async (iterations) => {
+      const keys = forge.pki.rsa.generateKeyPair(1024);
+      const cert = forge.pki.createCertificate();
+      cert.publicKey = keys.publicKey;
+      cert.serialNumber = '01';
+      cert.validity.notBefore = new Date();
+      cert.validity.notAfter = new Date(Date.now() + 86_400_000);
+      const attrs = [{ name: 'commonName', value: 'Test MAC iterations' }];
+      cert.setSubject(attrs);
+      cert.setIssuer(attrs);
+      cert.sign(keys.privateKey);
+      const pfxAsn1 = forge.pkcs12.toPkcs12Asn1(keys.privateKey, [cert], PIN, {
+        algorithm: '3des',
+      });
+      // PFX ::= SEQUENCE { version, authSafe, macData { mac, macSalt, iterations } }
+      const macData = pfxAsn1.value[2] as forge.asn1.Asn1;
+      (macData.value[2] as forge.asn1.Asn1).value = forge.asn1.integerToDer(iterations).getBytes();
+      const der = forge.asn1.toDer(pfxAsn1).getBytes();
+      const pfx = Uint8Array.from(der, (ch) => ch.charCodeAt(0));
+      await expect(parsePfx(pfx, PIN)).rejects.toMatchObject({ code: 'pfx_unsupported_algo' });
+    },
+    30_000,
+  );
+
   it('throws SignerError(pfx_corrupt) on truncated DER', async () => {
     const pfx = loadFixture('rsa2048-valid.p12');
     const truncated = pfx.slice(0, 50); // chop off most of the structure

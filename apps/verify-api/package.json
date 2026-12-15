@@ -1,6 +1,6 @@
 {
   "name": "@firma-ec/verify-api",
-  "version": "0.4.4",
+  "version": "0.4.5",
   "private": true,
   "type": "module",
   "description": "Public PAdES verification API for firmar.ec — Fastify + @firma-ec/verifier. Handles NO private keys.",
@@ -20,11 +20,11 @@
     "@firma-ec/tsl-ec": "workspace:^",
     "@firma-ec/verifier": "workspace:^",
     "asn1js": "^3.0.5",
-    "fastify": "^5.2.0",
+    "fastify": "^5.12.2",
     "fastify-plugin": "^5.1.0",
     "pino": "^9.5.0",
     "pkijs": "^3.2.4",
-    "zod": "^4.4.3"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@types/node": "^20.0.0",

@@ -1,3 +1,11 @@
+## Dependencias — 2026-12-14 (landing 0.7.17, PWA 0.29.3, signer 0.13.2, verifier 1.2.5, ltv-validation 1.0.3, verify-api 0.4.5, stats-backend 0.2.2, inbox-backend 0.0.2)
+
+- Parches de seguridad sin cambio de versión mayor: node-forge 1.4.1 (firmador, verificador, LTV y PWA), fastify 5.12.2 y zod 4.6.6 (backends), axios 1.20 (inbox) y, por `pnpm.overrides`, undici, devalue, vite 6, brace-expansion, cross-spawn, fast-uri, find-my-way, follow-redirects, form-data, js-yaml, nanoid, postcss, smol-toml, source-map-js, svgo, tmp, ws y effect. `pnpm audit` pasa de 93 avisos altos o críticos a 18.
+- verify-api: fastify 5.12 trata un `trustProxy` numérico como «no confiar en ningún proxy» (arreglo de la suplantación por número de saltos). `TRUST_PROXY` con un número ahora corta el arranque con un error claro en vez de juntar a todos los clientes en un solo cubo de límite de tasa; se usa la lista CIDR/IP del borde. Producción usa `false`: no cambia nada. stats-backend e inbox-backend usan `true` y tampoco cambian.
+- Firmador y PWA: un .p12 con 0 iteraciones de MAC o más de 1.000.000 (node-forge 1.4.1+ los rechaza con un mensaje que empieza por «PKCS#12 MAC») se informa como `pfx_unsupported_algo` y no como PIN incorrecto.
+- Prueba del corpus OCSP: el certificado delegado «sin OCSPSigning» declara `serverAuth` por nombre; node-forge 1.4.1+ rechaza el OID con punto que antes codificaba como bytes basura.
+- Los 18 restantes (12 GHSA) solo se cierran con versiones mayores: astro 6/7 y sharp 0.35 (build de la landing), vitest 3, tinypool 2 y vite 5 (pruebas), zod 3 (knip, sitemap) y deepmerge-ts 8 (prisma CLI). Quedan en `pnpm.auditConfig.ignoreGhsas` y el paso Audit del CI sigue bloqueando cualquier aviso nuevo.
+
 ## Landing 0.7.16 — 2026-12-14
 
 - Contraste: el «.ec» del logo de la cabecera pasa a `#A0640F` en tema claro (4,6:1 sobre el fondo; antes 2,96:1) y conserva `#C9821E` en oscuro. La etiqueta «500» de la página de error usa un rojo más claro en tema oscuro (5,5:1).

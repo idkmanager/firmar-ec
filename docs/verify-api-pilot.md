@@ -39,8 +39,9 @@ Antes de escalar hay que mover ambos al token-bucket de Redis que
 `inbox-backend` ya tiene.
 
 **`TRUST_PROXY=false`, que es lo contrario del consejo habitual.** Detrás de un
-edge lo correcto suele ser fijar el número de saltos para que los cubos por IP
-sigan funcionando. Aquí no aplica: en esta infraestructura la IP del visitante
+edge lo correcto suele ser fijar la lista CIDR/IP del borde para que los cubos
+por IP sigan funcionando (desde fastify 5.12 un número de saltos no confía en
+ningún proxy, y el servicio lo rechaza al arrancar). Aquí no aplica: en esta infraestructura la IP del visitante
 no llega al origen (medido en la landing: 1.498 de 1.498 peticiones con
 direcciones privadas) y además el producto prohíbe registrarla. El cubo que
 importa se agrupa por API key; confiar en una cabecera reenviada solo añadiría
