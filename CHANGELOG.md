@@ -1,3 +1,14 @@
+## Landing 0.7.18 — 2026-12-15
+
+Mejoras de búsqueda a partir de Search Console (28 días hasta el 12-dic) y de las páginas de resultados de Google. Va después de la 0.7.17 (dependencias, PR #43).
+
+- `/precios/`: el título pone el precio al principio («Firma electrónica Ecuador: $23.60 al año con IVA (2026)»), porque Google cortaba el anterior antes de la cifra; la descripción añade la vigencia de 7 días y su límite con el SRI. La tarifa de ICERT-EC se volvió a consultar el 15/12/2026 (sigue en USD 27,60).
+- `/verificar-firma-pdf/`: título «Cómo verificar o validar la firma de un PDF en Ecuador» y las preguntas frecuentes pasan al frontmatter, así que la página emite `FAQPage`; añade «¿Cómo valido una firma electrónica en Ecuador?».
+- `/firmar-documentos-en-linea/`: sección «¿Firmar en línea o con FirmaEC?» con tabla (datos ya publicados en la página de la alternativa, con su fuente) y dos preguntas nuevas. Título, H1 y primer párrafo sin cambios.
+- `/firma-electronica-ecuador/` y `/como-firmar-con-certificado-bce/`: preguntas frecuentes como `FAQPage`.
+- Portada: el bloque «Explora» enlaza en el cuerpo a firmar en línea, verificar y la alternativa a FirmaEC (antes solo desde el pie).
+- Microsoft Clarity se carga tras `load` y en un hueco libre del hilo principal (como mucho 2 s después), para no restar tiempo de interacción en móvil.
+
 ## Dependencias — 2026-12-14 (landing 0.7.17, PWA 0.29.3, signer 0.13.2, verifier 1.2.5, ltv-validation 1.0.3, verify-api 0.4.5, stats-backend 0.2.2, inbox-backend 0.0.2)
 
 - Parches de seguridad sin cambio de versión mayor: node-forge 1.4.1 (firmador, verificador, LTV y PWA), fastify 5.12.2 y zod 4.6.6 (backends), axios 1.20 (inbox) y, por `pnpm.overrides`, undici, devalue, vite 6, brace-expansion, cross-spawn, fast-uri, find-my-way, follow-redirects, form-data, js-yaml, nanoid, postcss, smol-toml, source-map-js, svgo, tmp, ws y effect. `pnpm audit` pasa de 93 avisos altos o críticos a 18.
