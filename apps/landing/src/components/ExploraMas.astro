@@ -52,6 +52,31 @@ const links = [
       ? 'Firmar y verificar es gratis. El certificado .p12 lo emite una ECI acreditada.'
       : 'Signing and verifying is free. The .p12 certificate is issued by an accredited ECI.',
   },
+  // Guías más buscadas: antes solo se enlazaban desde el pie, sin enlace en el cuerpo.
+  {
+    routeKey: 'firmar-documentos-en-linea',
+    icon: 'i-lucide-pen-tool',
+    title: es ? 'Firmar un PDF en línea' : 'Sign a PDF online',
+    body: es
+      ? 'Paso a paso con tu certificado .p12, desde el navegador o el celular.'
+      : 'Step by step with your .p12 certificate, from the browser or your phone.',
+  },
+  {
+    routeKey: 'verificar-firma-pdf',
+    icon: 'i-lucide-scan-search',
+    title: es ? 'Verificar una firma' : 'Verify a signature',
+    body: es
+      ? 'Comprueba si un PDF firmado es válido: integridad, emisor y revocación.'
+      : 'Check whether a signed PDF is valid: integrity, issuer and revocation.',
+  },
+  {
+    routeKey: 'alternativa-firmaec',
+    icon: 'i-lucide-repeat',
+    title: es ? 'Alternativa a FirmaEC' : 'FirmaEC alternative',
+    body: es
+      ? 'Qué cambia entre firmar en el navegador y la app oficial que se instala.'
+      : 'What changes between signing in the browser and the official installed app.',
+  },
 ];
 
 // Producto hermano (sitio propio, solo en español). Banda ancha para no

@@ -13,7 +13,7 @@ related:
   - { title: "Firmar con Security Data", href: "/como-firmar-con-certificado-security-data/" }
 faq:
   - question: "¿Cuánto cuesta la firma electrónica en Ecuador en 2026?"
-    answer: "Depende del proveedor, la vigencia y la modalidad. Como referencias consultadas el 16/09/2026, el certificado en archivo de ICERT-EC cuesta USD 27,60 por dos años y el de Uanataca · Namirial vendido en tienda.firmar.ec cuesta USD {{oneYear}} por un año. Ambos precios incluyen IVA. No son una tarifa única para todo el mercado."
+    answer: "Depende del proveedor, la vigencia y la modalidad. Como referencias consultadas el 15/12/2026, el certificado en archivo de ICERT-EC cuesta USD 27,60 por dos años y el de Uanataca · Namirial vendido en tienda.firmar.ec cuesta USD {{oneYear}} por un año. Ambos precios incluyen IVA. No son una tarifa única para todo el mercado."
   - question: "¿Es gratis firmar un PDF si ya tengo el certificado?"
     answer: "Sí. Puedes utilizar la herramienta web de firmar.ec para firmar PDFs gratis con tu certificado .p12 o .pfx y su contraseña. La compra y renovación del certificado se pagan aparte al proveedor elegido."
   - question: "¿El precio de un certificado en archivo incluye un token USB?"
@@ -22,7 +22,7 @@ faq:
     answer: "Sí. tienda.firmar.ec comercializa certificados en archivo emitidos por Uanataca · Namirial. La herramienta web para firmar PDFs es independiente de esa compra y puede usarse con certificados compatibles adquiridos a otros proveedores."
 ---
 
-**El precio de una firma electrónica en Ecuador depende del emisor, la vigencia y el formato del certificado.** Como referencias con fuente publicada, **ICERT-EC ofrece el archivo `.p12` por USD 27,60 para dos años**, mientras que **tienda.firmar.ec publica USD {{oneYear}} por un año** para el certificado de Uanataca · Namirial. Ambos importes incluyen IVA y fueron consultados el **16/09/2026**.
+**El precio de una firma electrónica en Ecuador depende del emisor, la vigencia y el formato del certificado.** Como referencias con fuente publicada, **ICERT-EC ofrece el archivo `.p12` por USD 27,60 para dos años**, mientras que **tienda.firmar.ec publica USD {{oneYear}} por un año** para el certificado de Uanataca · Namirial. Ambos importes incluyen IVA y fueron consultados el **15/12/2026**.
 
 **Firmar un PDF en la herramienta web de firmar.ec es gratis.** Lo que compras a un proveedor es el certificado electrónico; después lo utilizas con un firmador compatible.
 

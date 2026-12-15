@@ -3,7 +3,7 @@ title: "Firma electrónica en Ecuador: guía completa 2026"
 description: "Cómo funciona la firma electrónica en Ecuador: marco legal LCE, ECIs acreditadas por ARCOTEL, validez ante SRI/banco/notario y dónde firmar gratis."
 lang: es
 datePublished: "2026-05-08"
-dateModified: "2026-08-23"
+dateModified: "2026-12-15"
 h1: "Firma electrónica en Ecuador"
 breadcrumbs:
   - { name: "Firma electrónica en Ecuador", url: "https://firmar.ec/firma-electronica-ecuador/" }
@@ -16,6 +16,13 @@ related:
   - { title: "Cómo verificar la firma de un PDF", href: "/verificar-firma-pdf/" }
   - { title: "¿Qué es PAdES?", href: "/que-es-firma-pades/" }
   - { title: "Glosario", href: "/glosario/" }
+faq:
+  - question: "¿La firma de firmar.ec tiene la misma validez que FirmaEC desktop?"
+    answer: "Sí. Ambas producen una firma PAdES B-B con tu certificado; la validez legal depende de que el certificado sea de una ECI acreditada por ARCOTEL."
+  - question: "¿Funciona sin internet?"
+    answer: "Sí, para verificar y también para firmar con la configuración por defecto (PAdES B-B). Necesitan red el sello de tiempo (TSA) y la validación a largo plazo (LTV), desactivados por defecto, y la primera firma con un .p12 que viene solo con la hoja, porque se descarga el certificado intermedio de la AC."
+  - question: "¿Puedo perder mi certificado?"
+    answer: "Si pierdes el .p12 y la contraseña, debes solicitar uno nuevo a tu ECI; no es recuperable."
 ---
 
 En Ecuador, **firmar electrónicamente un documento tiene la misma validez legal que firmarlo a mano**, siempre que se haga con un certificado digital emitido por una **Entidad de Certificación de Información (ECI) acreditada por ARCOTEL**. Esta guía resume el marco legal, los actores autorizados, los formatos válidos y dónde puedes firmar gratis sin instalar Java.
@@ -86,13 +93,7 @@ El SRI valida XML firmados con XAdES-BES siguiendo su propia política. firmar.e
 3. **Mantén tu certificado vigente**. Las ECIs avisan antes del vencimiento; los pasos y qué pasa con lo ya firmado están en [renovar el certificado](/renovar-certificado-firma-electronica/).
 4. **Si vas a firmar con tu certificado en una web, verifica que sea cliente puro** (la llave nunca debe salir de tu navegador). firmar.ec lo es; muchas alternativas no.
 
-## Preguntas frecuentes
-
-Resumen rápido (versión completa en [/faq](/faq)):
-
-- **¿La firma de firmar.ec tiene la misma validez que FirmaEC desktop?** Sí. Ambas producen PAdES B-B con tu certificado.
-- **¿Funciona sin internet?** Sí, para verificar y también para firmar con la configuración por defecto (PAdES B-B). Necesitan red el sello de tiempo (TSA) y la validación a largo plazo (LTV), desactivados por defecto, y la primera firma con un `.p12` que viene solo con la hoja, porque se descarga el certificado intermedio de la AC.
-- **¿Puedo perder mi certificado?** Si pierdes el `.p12` y la contraseña, debes solicitar uno nuevo a tu ECI; no es recuperable.
+Más dudas resueltas en las [preguntas frecuentes](/faq/).
 
 ## Recursos oficiales
 
