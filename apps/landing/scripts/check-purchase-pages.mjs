@@ -6,7 +6,7 @@ const dist = new URL('../dist/', import.meta.url);
 const readOutput = (path) => readFile(new URL(path, dist), 'utf8');
 const store = 'https://tienda.firmar.ec';
 const priceDescription =
-  'Certificado de firma electrónica .p12 con IVA incluido: 1 año $23.60, 2 años $35.90. Tabla por vigencia, qué revisar antes de pagar y compra en línea.';
+  'Certificado .p12 con IVA: 1 año $23.60, 2 años $35.90 y 7 días $8.00 (no sirve para el SRI). Compara emisores y compra en línea.';
 
 function links(html, origin) {
   return [...html.matchAll(/<a\b[^>]*?\shref="([^"]+)"/gi)]
@@ -27,7 +27,7 @@ test('/precios/ publishes the purchase title and description', async () => {
   const html = await readOutput('precios/index.html');
   assert.equal(
     html.match(/<title>([^<]+)<\/title>/)?.[1],
-    'Precio de la firma electrónica en Ecuador 2026: $23.60 al año — firmar.ec',
+    'Firma electrónica Ecuador: $23.60 al año con IVA (2026) — firmar.ec',
   );
   assert.equal(
     html.match(/<meta name="description" content="([^"]+)"/)?.[1],
