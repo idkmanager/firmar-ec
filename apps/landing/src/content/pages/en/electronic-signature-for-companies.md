@@ -43,6 +43,10 @@ They vary by ECI (ARCOTEL-accredited certification entity), but in general:
 
 Compare issuers and prices in the [ECI comparison](/en/certificate-issuers-ecuador/) and the [pricing table](/en/pricing/). For the fast path, [tienda.firmar.ec](https://tienda.firmar.ec/precios?utm_source=landing&utm_medium=guia-empresas-en) issues legal-representative and company-member certificates **online, in minutes**, uploading the RUC and the appointment as PDFs.
 
+> **Are you going to invoice electronically?** With your `.p12` signature you can issue SRI invoices from [3tap](https://3tap.ec/). Guide: [electronic signature for invoicing](https://3tap.ec/firma-electronica-para-facturar/) (in Spanish).
+
+If you do not have a certificate yet, you can [buy your electronic signature certificate (.p12)](https://tienda.firmar.ec/certificado-p12?utm_source=landing&utm_medium=guia-empresas-p12-en) online.
+
 ## Signing the documents: free, nothing to install
 
 With the company's `.p12` loaded in [firmar.ec](/en/how-to-sign-pdf/), the representative signs contracts from any browser — mobile included — without Java or desktop software. Counterparties verify the signature for free at [verify-pdf-signature](/en/verify-pdf-signature/), including the role and company stated in the certificate.

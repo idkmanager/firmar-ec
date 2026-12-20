@@ -61,6 +61,8 @@ This matters when signing:
 - **Get it fastest**: ECIs with remote video identification (ArgosData, UANATACA, Datil, ANF AC) — issuance in 24–72 business hours.
 - **Compare published prices**: ICERT-EC lists **USD 27.60 including VAT for two years** for its `.p12` file certificate, checked on 16 September 2026. Compare the same format, validity period and tax basis; this figure alone does not establish which provider is cheapest. See [prices with sources](/en/pricing/).
 
+> **Are you going to invoice electronically?** With your `.p12` signature you can issue SRI invoices from [3tap](https://3tap.ec/). Guide: [electronic signature for invoicing](https://3tap.ec/firma-electronica-para-facturar/) (in Spanish).
+
 ### If you would rather buy it here
 
 This comparison is independent and reorders nothing out of self-interest, but it is

@@ -77,6 +77,8 @@ Any service that charges for signing a PDF is charging for **convenience**, not 
 
 The SRI validates XML files signed with XAdES-BES according to its own policy. firmar.ec **does not produce XAdES** in v1 (only PAdES); for electronic invoicing, use your accounting system or FirmaEC. However, **administrative PDFs** (RUC certificates, declarations, authorisations that the SRI requires in PDF format) signed with firmar.ec are **fully valid**.
 
+> **Are you going to invoice electronically?** With your `.p12` signature you can issue SRI invoices from [3tap](https://3tap.ec/). Guide: [electronic signature for invoicing](https://3tap.ec/firma-electronica-para-facturar/) (in Spanish).
+
 ## Security recommendations
 
 1. **Never share your `.p12` file.** It is the digital equivalent of your signature and national ID combined.

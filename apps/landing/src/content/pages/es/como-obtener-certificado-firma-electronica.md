@@ -40,6 +40,8 @@ Varían ligeramente por ECI, pero en general necesitas:
 
 Haces el trámite en el portal de la ECI elegida, pagas la emisión (el **costo y la vigencia varían según la ECI** —1, 2 o más años—; consúltalo directamente con cada entidad) y descargas tu certificado o recibes tu token.
 
+Si aún no tienes certificado, puedes [comprar tu certificado de firma electrónica .p12](https://tienda.firmar.ec/certificado-p12?utm_source=landing&utm_medium=guia-obtener) en línea.
+
 ## 5. Empieza a firmar
 
 Con tu `.p12` listo, [firma cualquier PDF gratis en firmar.ec](/como-firmar-pdf/): sin instalar nada, también desde el celular, y con la misma validez legal que la firma manuscrita (LCE 2002-67).

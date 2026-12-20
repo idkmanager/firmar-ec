@@ -36,6 +36,8 @@ They vary slightly by ECI, but in general you need:
 
 You complete the process on your chosen ECI's portal, pay the issuance fee (the **cost and validity vary by ECI** —1, 2 or more years—; check directly with each entity) and download your certificate or receive your token.
 
+If you do not have a certificate yet, you can [buy your electronic signature certificate (.p12)](https://tienda.firmar.ec/certificado-p12?utm_source=landing&utm_medium=guia-obtener-en) online.
+
 ## 5. Start signing
 
 With your `.p12` ready, [sign any PDF for free on firmar.ec](/en/how-to-sign-pdf/): no install, on mobile too, and with the same legal validity as a handwritten signature (LCE 2002-67).

@@ -29,9 +29,11 @@ related:
 
 ## What you need to e-invoice
 
-1. **A valid electronic signature certificate** from an accredited ECI — [natural person](/en/how-to-get-an-electronic-certificate/) if you invoice with a personal RUC, or [legal representative / legal entity](/en/electronic-signature-for-companies/) if a company invoices.
+1. **A valid electronic signature certificate** from an accredited ECI — [natural person](/en/how-to-get-an-electronic-certificate/) if you invoice with a personal RUC, or [legal representative / legal entity](/en/electronic-signature-for-companies/) if a company invoices. If you do not have one yet, you can [buy the electronic signature certificate (.p12)](https://tienda.firmar.ec/certificado-p12?utm_source=landing&utm_medium=guia-sri-en) online.
 2. **An invoicing system**: SRI's free invoicing tool or a private accounting system. You load your `.p12` once and it signs every receipt.
 3. **SRI environment enabled**: testing, then production, requested through SRI en Línea.
+
+> **Are you going to invoice electronically?** With your `.p12` signature you can issue SRI invoices from [3tap](https://3tap.ec/). Guide: [electronic signature for invoicing](https://3tap.ec/firma-electronica-para-facturar/) (in Spanish).
 
 ## Common SRI signature errors
 

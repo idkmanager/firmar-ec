@@ -62,6 +62,8 @@ Puedes utilizar el flujo con contratos, actas, formularios, oficios y otros docu
 
 Para facturación electrónica, distingue el comprobante **XML** de su representación en PDF. Este firmador de PDF no reemplaza el sistema que genera y firma el XML para el SRI.
 
+> **¿Vas a facturar electrónicamente?** Con tu firma `.p12` puedes emitir facturas del SRI desde [3tap](https://3tap.ec/). Guía: [firma electrónica para facturar](https://3tap.ec/firma-electronica-para-facturar/).
+
 ## ¿Dónde se procesan el PDF y la clave privada?
 
 La firma se calcula en tu navegador. **El PDF, el certificado `.p12` y la contraseña no se envían a un servidor de firma.** Si eliges compartir el resultado después de descargarlo, se lo estarás enviando al destinatario que selecciones.

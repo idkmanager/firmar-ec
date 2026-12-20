@@ -58,6 +58,8 @@ Use this workflow with contracts, minutes, forms, letters and other documents **
 
 For electronic invoicing, distinguish the **XML** document from its PDF representation. This PDF signing tool does not replace the system that creates and signs the XML for the SRI.
 
+> **Are you going to invoice electronically?** With your `.p12` signature you can issue SRI invoices from [3tap](https://3tap.ec/). Guide: [electronic signature for invoicing](https://3tap.ec/firma-electronica-para-facturar/) (in Spanish).
+
 ## Where are the PDF and private key processed?
 
 The signature is computed in your browser. **The PDF, `.p12` certificate and password are not sent to a signing server.** If you choose to share the result after downloading it, you are sending it to the recipient you select.
