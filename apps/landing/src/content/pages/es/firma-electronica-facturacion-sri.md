@@ -29,9 +29,11 @@ related:
 
 ## Qué necesitas para facturar electrónicamente
 
-1. **Certificado de firma electrónica vigente** de una ECI acreditada — de [persona natural](/como-obtener-certificado-firma-electronica/) si facturas con tu RUC personal, o de [representante legal / persona jurídica](/firma-electronica-para-empresas/) si factura una compañía.
+1. **Certificado de firma electrónica vigente** de una ECI acreditada — de [persona natural](/como-obtener-certificado-firma-electronica/) si facturas con tu RUC personal, o de [representante legal / persona jurídica](/firma-electronica-para-empresas/) si factura una compañía. Si aún no lo tienes, puedes [comprar el certificado de firma electrónica .p12](https://tienda.firmar.ec/certificado-p12?utm_source=landing&utm_medium=guia-sri) en línea.
 2. **Un sistema de facturación**: el facturador gratuito del SRI o un sistema contable privado. Ahí cargas tu `.p12` una sola vez y el sistema firma cada comprobante.
 3. **Ambiente habilitado en el SRI**: pruebas y luego producción, trámite que se hace en SRI en Línea.
+
+> **¿Vas a facturar electrónicamente?** Con tu firma `.p12` puedes emitir facturas del SRI desde [3tap](https://3tap.ec/). Guía: [firma electrónica para facturar](https://3tap.ec/firma-electronica-para-facturar/).
 
 ## Errores comunes de firma en el SRI
 

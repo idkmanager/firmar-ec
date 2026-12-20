@@ -35,7 +35,13 @@ export const organization = ({ lang }: OrgArgs) => ({
     lang === 'es'
       ? 'PWA pública ecuatoriana de firma y verificación de PDFs con certificados digitales nacionales. Open source. Cumple LOPDP por diseño.'
       : 'Ecuadorian public PWA for signing and verifying PDFs with national digital certificates. Open source. LOPDP-compliant by design.',
-  parentOrganization: { '@type': 'Organization', name: SITE.operator, url: SITE.operatorUrl },
+  // D-U-N-S de IDKMANAGER S.A.S. (el operador), no de la marca firmar.ec.
+  parentOrganization: {
+    '@type': 'Organization',
+    name: SITE.operator,
+    url: SITE.operatorUrl,
+    duns: '890004577',
+  },
   sameAs: [SITE.githubOrg, SITE.githubPersonal],
   contactPoint: [
     {

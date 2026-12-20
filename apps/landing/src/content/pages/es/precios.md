@@ -58,6 +58,10 @@ No elijas solo por el importe menor: los productos de vigencia corta pueden tene
 
 Firmar el PDF de una factura tampoco reemplaza la firma del comprobante XML que realiza tu sistema de facturación.
 
+> **¿Vas a facturar electrónicamente?** Con tu firma `.p12` puedes emitir facturas del SRI desde [3tap](https://3tap.ec/). Guía: [firma electrónica para facturar](https://3tap.ec/firma-electronica-para-facturar/).
+
+Para ver importes, consulta los [precios del certificado de firma electrónica](https://tienda.firmar.ec/precios?utm_source=landing&utm_medium=precios-guia-sri) o el [certificado para facturación electrónica](https://tienda.firmar.ec/facturacion-electronica?utm_source=landing&utm_medium=precios-guia-sri).
+
 ## ¿Qué se paga aparte de la herramienta para firmar?
 
 El proveedor define el precio y las condiciones de emisión, renovación, token físico, reemisión o recuperación del certificado. Consulta cuáles de esos servicios incluye la oferta; no hay un recargo universal aplicable a todas las entidades.

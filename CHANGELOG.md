@@ -1,3 +1,11 @@
+## Landing 0.7.19 — 2026-12-20
+
+Enlaces cruzados hacia 3tap.ec y hacia páginas profundas de tienda.firmar.ec. Sin cambios de título, H1 ni descripción.
+
+- Facturación del SRI: un bloque «¿Vas a facturar electrónicamente?» enlaza a 3tap.ec y a su guía de firma para facturar, en la guía de firma y SRI, precios, empresas, firma electrónica en Ecuador, comparativa de emisores y firmar en línea (ES y EN).
+- Tienda: enlaces de texto a `/certificado-p12`, `/precios` y `/facturacion-electronica` en la guía del SRI, precios, empresas y cómo obtener un certificado (ES y EN). Solo `utm_source` y `utm_medium`, sin `utm_campaign` ni `utm_content`.
+- JSON-LD: el operador (`parentOrganization`) lleva el D-U-N-S de IDKMANAGER S.A.S.
+
 ## Landing 0.7.18 — 2026-12-15
 
 Mejoras de búsqueda a partir de Search Console (28 días hasta el 12-dic) y de las páginas de resultados de Google. Va después de la 0.7.17 (dependencias, PR #43).

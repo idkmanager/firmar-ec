@@ -86,6 +86,8 @@ Cualquier servicio que cobre por firmar un PDF está cobrando por la **convenien
 
 El SRI valida XML firmados con XAdES-BES siguiendo su propia política. firmar.ec **no produce XAdES** en v1 (solo PAdES); para facturación electrónica usa tu sistema contable o FirmaEC. Sin embargo, **PDFs administrativos** (RUC, declaraciones, autorizaciones que el SRI requiere en formato PDF) firmados con firmar.ec son **plenamente válidos**.
 
+> **¿Vas a facturar electrónicamente?** Con tu firma `.p12` puedes emitir facturas del SRI desde [3tap](https://3tap.ec/). Guía: [firma electrónica para facturar](https://3tap.ec/firma-electronica-para-facturar/).
+
 ## Recomendaciones de seguridad
 
 1. **Nunca compartas tu archivo `.p12`**. Es el equivalente digital de tu firma + cédula juntos.

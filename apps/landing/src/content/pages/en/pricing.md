@@ -58,6 +58,10 @@ Do not choose solely by the lowest amount: short-validity products may have rest
 
 Signing an invoice's PDF also does not replace the XML signature produced by your invoicing system.
 
+> **Are you going to invoice electronically?** With your `.p12` signature you can issue SRI invoices from [3tap](https://3tap.ec/). Guide: [electronic signature for invoicing](https://3tap.ec/firma-electronica-para-facturar/) (in Spanish).
+
+For amounts, see the [electronic signature certificate prices](https://tienda.firmar.ec/precios?utm_source=landing&utm_medium=pricing-guide-sri-en) or the [certificate for electronic invoicing](https://tienda.firmar.ec/facturacion-electronica?utm_source=landing&utm_medium=pricing-guide-sri-en).
+
 ## What costs are separate from the signing tool?
 
 The provider sets prices and conditions for issuance, renewal, physical tokens, reissuance and certificate recovery. Check which services are included in the offer; there is no universal surcharge applying to every provider.

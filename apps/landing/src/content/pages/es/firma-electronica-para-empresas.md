@@ -43,6 +43,10 @@ Varían por ECI (Entidad de Certificación acreditada por ARCOTEL), pero en gene
 
 Compara emisores y precios en la [comparativa de ECIs](/comparativa-emisores-ecuador/) y en la [tabla de precios](/precios/). Si prefieres el camino corto, en [tienda.firmar.ec](https://tienda.firmar.ec/?utm_source=landing&utm_medium=guia-empresas) la emisión de certificados de representante legal y miembro de empresa se hace **en línea, en minutos**, subiendo el RUC y el nombramiento en PDF.
 
+> **¿Vas a facturar electrónicamente?** Con tu firma `.p12` puedes emitir facturas del SRI desde [3tap](https://3tap.ec/). Guía: [firma electrónica para facturar](https://3tap.ec/firma-electronica-para-facturar/).
+
+Si aún no tienes certificado, puedes [comprar tu certificado de firma electrónica .p12](https://tienda.firmar.ec/certificado-p12?utm_source=landing&utm_medium=guia-empresas-p12) en línea.
+
 ## Firmar los documentos: gratis y sin instalar nada
 
 Con el `.p12` de la empresa cargado en [firmar.ec](/como-firmar-pdf/), el representante firma contratos desde cualquier navegador — también desde el celular — sin Java ni software adicional. La contraparte verifica la firma gratis en [verificar-firma-pdf](/verificar-firma-pdf/), incluyendo el cargo y la empresa que constan en el certificado.
