@@ -5,6 +5,7 @@ import FirmarFacil from '../components/FirmarFacil.astro';
 import Hero from '../components/Hero.astro';
 import OperadoPor from '../components/OperadoPor.astro';
 import SponsorsStrip from '../components/SponsorsStrip.astro';
+import StoreOffer from '../components/StoreOffer.astro';
 import { getLangFromUrl, useTranslations } from '../i18n/utils.ts';
 import Base from '../layouts/Base.astro';
 import { organization, softwareApplication, website } from '../lib/jsonld.ts';
@@ -21,6 +22,7 @@ const jsonld = [organization({ lang }), website({ lang }), softwareApplication({
   ogImage="/og/home.png"
   jsonld={jsonld}
 >
+  <StoreOffer variant="strip" />
   <Hero />
   <FirmarFacil />
   <ComoFunciona />

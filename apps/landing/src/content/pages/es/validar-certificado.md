@@ -10,6 +10,7 @@ related:
   - { title: "Cómo verificar la firma de un PDF", href: "/verificar-firma-pdf/" }
   - { title: "Cómo firmar un PDF", href: "/como-firmar-pdf/" }
   - { title: "Cómo obtener un certificado", href: "/como-obtener-certificado-firma-electronica/" }
+  - { title: "Renovar la licencia de conducir en línea", href: "/renovar-licencia-de-conducir-en-linea/" }
 ---
 
 ## ¿Qué comprueba la validación?

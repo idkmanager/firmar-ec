@@ -12,6 +12,7 @@ related:
   - { title: "Cómo obtener un certificado", href: "/como-obtener-certificado-firma-electronica/" }
   - { title: "Precios por ECI", href: "/precios/" }
   - { title: "Cómo firmar un PDF", href: "/como-firmar-pdf/" }
+  - { title: "Renovar la licencia de conducir en línea", href: "/renovar-licencia-de-conducir-en-linea/" }
 ---
 
 > **¿Cómo se renueva una firma electrónica?** Técnicamente no se "extiende": la ECI emite un **certificado nuevo** con nuevas llaves y nueva vigencia. El trámite es más corto que la primera emisión (tu identidad ya está validada ante la ECI en la mayoría de casos) y conviene hacerlo **antes** del vencimiento. Puedes revisar la fecha de expiración de tu `.p12` gratis en [validar-certificado](/validar-certificado/).

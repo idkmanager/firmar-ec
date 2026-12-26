@@ -11,6 +11,7 @@ related:
   - { title: "Cómo obtener un certificado de firma electrónica", href: "/como-obtener-certificado-firma-electronica/" }
   - { title: "Firmar documentos en línea", href: "/firmar-documentos-en-linea/" }
   - { title: "Firmar con Security Data", href: "/como-firmar-con-certificado-security-data/" }
+  - { title: "Renovar la licencia de conducir en línea", href: "/renovar-licencia-de-conducir-en-linea/" }
 faq:
   - question: "¿Cuánto cuesta la firma electrónica en Ecuador en 2026?"
     answer: "Depende del proveedor, la vigencia y la modalidad. Como referencias consultadas el 15/12/2026, el certificado en archivo de ICERT-EC cuesta USD 27,60 por dos años y el de Uanataca · Namirial vendido en tienda.firmar.ec cuesta USD {{oneYear}} por un año. Ambos precios incluyen IVA. No son una tarifa única para todo el mercado."

@@ -1,16 +1,30 @@
 ---
 import { certificatePlans, sevenDayRestriction } from '../data/certificate-prices.ts';
+import { offerPrice } from '../data/store-offer.ts';
 import { storeCtaLink } from '../lib/store-cta.ts';
 import { storeCampaign } from '../lib/store.ts';
+import StoreOffer from './StoreOffer.astro';
 
 const campaign = storeCampaign(Astro.url.pathname);
+const plans = (Object.keys(certificatePlans) as (keyof typeof certificatePlans)[]).map((key) => {
+  const { label, price, productId } = certificatePlans[key];
+  const offer = offerPrice(key);
+  return {
+    key,
+    productId,
+    text: `Comprar ${label.es} · $${price.toFixed(2)}`,
+    offerText: offer === undefined ? undefined : `Comprar ${label.es} · $${offer.toFixed(2)}`,
+  };
+});
 ---
-<div class="my-4">
+<StoreOffer />
+<div class="my-4" data-certificate-purchase>
   <ul class="m-0 flex list-none flex-col gap-2 p-0 sm:flex-row sm:flex-wrap">
-    {Object.entries(certificatePlans).map(([key, { label, price, productId }]) => (
+    {plans.map(({ key, productId, text, offerText }) => (
       <li>
         <a
           href={storeCtaLink({ productId, campaign, content: 'top' })}
+          data-offer-label={offerText}
           aria-describedby={key === 'sevenDays' ? 'seven-day-restriction' : undefined}
           class:list={[
             'inline-flex min-h-11 w-full items-center justify-center rounded-md border px-4 py-2 text-sm font-semibold focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2 sm:w-auto',
@@ -18,9 +32,7 @@ const campaign = storeCampaign(Astro.url.pathname);
               ? 'border-brand-500 bg-brand-500 text-white hover:bg-brand-600'
               : 'border-ink-300 text-ink-900 hover:border-brand-500 dark:border-ink-700 dark:text-ink-100',
           ]}
-        >
-          Comprar {label.es} · {`$${price.toFixed(2)}`}
-        </a>
+        >{text}</a>
       </li>
     ))}
   </ul>
@@ -28,3 +40,11 @@ const campaign = storeCampaign(Astro.url.pathname);
     <strong>7 días:</strong> {sevenDayRestriction}
   </p>
 </div>
+<script is:inline>
+  // StoreOffer decide si la oferta está vigente; aquí solo cambia el texto de los botones.
+  if ('storeOfferActive' in document.documentElement.dataset) {
+    document.querySelectorAll('[data-certificate-purchase] a[data-offer-label]').forEach(function (a) {
+      a.textContent = a.dataset.offerLabel;
+    });
+  }
+</script>

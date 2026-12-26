@@ -36,6 +36,7 @@
 - [Cómo obtener un certificado de firma electrónica](https://firmar.ec/como-obtener-certificado-firma-electronica/): requisitos, proceso y elección de ECI.
 - [Firma electrónica para empresas y SAS](https://firmar.ec/firma-electronica-para-empresas/): certificado de representante legal vs miembro de empresa, requisitos con RUC, SERCOP/ECUAPASS.
 - [Renovar el certificado de firma electrónica](https://firmar.ec/renovar-certificado-firma-electronica/): cuándo y cómo renovar el .p12, qué pasa con lo ya firmado.
+- [Renovar la licencia de conducir en línea](https://firmar.ec/renovar-licencia-de-conducir-en-linea/): el portal de la ANT pide firma electrónica vigente, a nombre del titular y en archivo .p12 o .pfx; requisitos y pasos, con enlaces oficiales. firmar.ec es independiente de la ANT.
 - [Firma electrónica y facturación del SRI](https://firmar.ec/firma-electronica-facturacion-sri/): el mismo .p12 firma facturas (XAdES) y PDFs (PAdES); errores comunes.
 - [Verificar la firma de un PDF](https://firmar.ec/verificar-firma-pdf/): comprobar validez de firmas existentes, gratis y offline.
 - [Validar un certificado .p12](https://firmar.ec/validar-certificado/): comprobar emisor, vigencia y cadena de confianza.

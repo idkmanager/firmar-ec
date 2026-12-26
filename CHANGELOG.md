@@ -1,3 +1,8 @@
+## Landing 0.7.20 — 2026-12-25
+
+- Guía nueva `/renovar-licencia-de-conducir-en-linea/`: qué firma electrónica pide el portal de la ANT, qué tener listo y los pasos, con fuentes oficiales. Enlazada desde precios, renovar y obtener certificado, qué es la firma electrónica, validar certificado y `llms.txt`.
+- Aviso de la oferta de fin de año de tienda.firmar.ec en la portada, `/precios/` y la guía nueva. Lo muestra el navegador del 25 al 31 de diciembre (hora de Ecuador) y desaparece solo; el HTML publicado conserva los precios normales. En `/precios/` los botones de 1 y 2 años enseñan el precio de la oferta mientras dura.
+
 ## Landing 0.7.19 — 2026-12-20
 
 Enlaces cruzados hacia 3tap.ec y hacia páginas profundas de tienda.firmar.ec. Sin cambios de título, H1 ni descripción.

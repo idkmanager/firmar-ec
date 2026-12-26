@@ -14,6 +14,7 @@ related:
   - { title: "Renovar el certificado", href: "/renovar-certificado-firma-electronica/" }
   - { title: "Firma electrónica en Ecuador", href: "/firma-electronica-ecuador/" }
   - { title: "Cómo firmar con certificado del BCE", href: "/como-firmar-con-certificado-bce/" }
+  - { title: "Renovar la licencia de conducir en línea", href: "/renovar-licencia-de-conducir-en-linea/" }
 ---
 
 > **¿Cómo obtienes un certificado de firma electrónica en Ecuador?** El certificado lo emite una **Entidad de Certificación de Información (ECI) acreditada por ARCOTEL** —no firmar.ec, que es solo la herramienta para firmar—. Eliges una ECI, presentas tu identificación (cédula o RUC), pagas la emisión y recibes tu certificado como **archivo `.p12`** o en **token USB**. Con ese certificado ya puedes [firmar PDFs gratis en firmar.ec](/como-firmar-pdf/).

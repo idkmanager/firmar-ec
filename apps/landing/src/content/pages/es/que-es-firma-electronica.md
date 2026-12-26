@@ -12,6 +12,7 @@ related:
   - { title: "Firma electrónica en Ecuador: marco legal", href: "/firma-electronica-ecuador/" }
   - { title: "ECIs autorizadas por ARCOTEL", href: "/comparativa-emisores-ecuador/" }
   - { title: "Cómo firmar un PDF", href: "/como-firmar-pdf/" }
+  - { title: "Renovar la licencia de conducir en línea", href: "/renovar-licencia-de-conducir-en-linea/" }
 ---
 
 > **La firma electrónica es un conjunto de datos electrónicos que se adjunta a un documento digital para identificar al firmante y vincularlo de forma única al contenido firmado.** En Ecuador, cuando esa firma se genera con un certificado digital emitido por una **ECI acreditada por ARCOTEL**, tiene la **misma validez legal que una firma manuscrita** (Ley 2002-67 de Comercio Electrónico, Art. 14). No es una imagen escaneada de tu firma, ni un dibujo con el dedo, ni una foto: es criptografía verificable.

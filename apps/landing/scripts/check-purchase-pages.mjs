@@ -75,6 +75,21 @@ test('/precios/ offers three distinct checkouts below the heading and a catalogu
   assertStoreAttribution(tool[0], 'precios');
 });
 
+test('the year-end offer ships hidden, dated and without replacing the regular prices', async () => {
+  for (const file of ['index.html', 'precios/index.html', 'renovar-licencia-de-conducir-en-linea/index.html']) {
+    const html = await readOutput(file);
+    const offers = html.match(/<aside\b[^>]*data-store-offer[^>]*>/g) ?? [];
+    assert.equal(offers.length, 1, file);
+    // Sin JavaScript (o pasada la fecha) la oferta no se ve.
+    assert.match(offers[0], /\shidden(?=[\s>=])/, file);
+    assert.match(offers[0], /data-from="2026-12-25T00:00:00-05:00"/, file);
+    assert.match(offers[0], /data-until="2027-01-01T00:00:00-05:00"/, file);
+  }
+  const precios = await readOutput('precios/index.html');
+  const labels = [...precios.matchAll(/data-offer-label="([^"]+)"/g)].map(([, label]) => label);
+  assert.deepEqual(labels, ['Comprar 1 año · $19.99', 'Comprar 2 años · $29.99']);
+});
+
 test('llms.txt publishes the dated store prices and landing URL', async () => {
   const llms = await readOutput('llms.txt');
   const section = llms.split('## Dónde comprar el certificado\n')[1]?.split('\n## ')[0] ?? '';
