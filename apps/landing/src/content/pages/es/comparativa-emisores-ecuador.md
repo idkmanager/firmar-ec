@@ -71,7 +71,7 @@ Cualquier ECI sirve **mientras emita el certificado en formato `.p12`** y tu sis
 
 ### Si firmas en **Quipux** (sector público)
 
-Necesitas **token USB físico** en muchos casos. Las ECIs públicas (**BCE, Registro Civil, ICERT-EC**) son la opción más segura porque el token es compatible nativamente con FirmaEC del MINTEL.
+Para enviar documentos desde tu cuenta de ciudadano sirve la firma **en archivo o en token**, de cualquier emisor autorizado por ARCOTEL ([requisitos oficiales](https://www.gob.ec/mit/tramites/habilitar-ciudadanos-elaboracion-envio-documentacion-firmada-electronicamente-traves-sistema-gestion-documental-quipux-0)). Si trabajas en una institución pública, pregunta antes qué tipo de firma usa.
 
 ### Si firmas desde **el celular o desde la web** (PWA)
 

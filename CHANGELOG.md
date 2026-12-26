@@ -1,6 +1,7 @@
 ## Landing 0.7.22 — 2026-12-26
 
 - Página nueva `/tramites-con-firma-electronica-ecuador/`: once trámites, en cuáles la firma electrónica es obligatoria, en cuáles solo para hacerlos en línea y qué alternativa hay, con la fuente oficial de cada uno (consultadas el 26/12/2026). Enlazada desde seis guías y `llms.txt`.
+- Comparativa de emisores: para Quipux ya no dice que haga falta token; la cuenta de ciudadano acepta archivo o token.
 
 ## Landing 0.7.21 — 2026-12-25
 
