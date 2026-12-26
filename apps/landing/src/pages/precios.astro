@@ -36,5 +36,13 @@ const articleProps = {
 <ArticleSeo {...articleProps}>
   <CertificatePurchase slot="after-title" />
   <Content />
+  <script is:inline>
+    // Explica junto a la tabla por qué los botones enseñan otro precio (ver StoreOffer.astro).
+    if ('storeOfferActive' in document.documentElement.dataset) {
+      document.querySelectorAll('[data-store-offer-note]').forEach(function (p) {
+        p.hidden = false;
+      });
+    }
+  </script>
   <ArticleStoreCta topic="pricing" position="tool" />
 </ArticleSeo>

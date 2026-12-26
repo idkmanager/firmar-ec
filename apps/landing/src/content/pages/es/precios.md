@@ -31,6 +31,8 @@ faq:
 
 La tabla compara la modalidad **archivo `.p12`**. Las vigencias son distintas: revisa la duración además del importe. No incluye tokens USB ni servicios de firma en la nube.
 
+<p hidden data-store-offer-note><strong>La tabla muestra el precio normal.</strong> Hasta el jueves 31 de diciembre de 2026, los certificados de 1 y 2 años de nuestra tienda están en oferta: verás el precio rebajado en los botones de arriba y al pagar.</p>
+
 | Proveedor y fuente | Vigencia | Precio con IVA |
 |---|---|---|
 | [ICERT-EC · Consejo de la Judicatura](https://www.icert.fje.gob.ec/tarifas-certificados/) | 2 años | **USD 27,60** |

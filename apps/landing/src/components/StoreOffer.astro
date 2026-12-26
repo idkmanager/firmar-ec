@@ -13,6 +13,8 @@ const usd = (value: number) => `$${value.toFixed(2)}`;
 const { oneYear, twoYears } = storeOffer.prices;
 const origin = encodeURIComponent(storeCampaign(Astro.url.pathname));
 const href = `${STORE_URL}/precios?utm_source=landing&utm_medium=offer&utm_campaign=oferta-fin-de-anio&utm_content=${origin}`;
+const linkClass =
+  'inline-block py-1 font-semibold text-brand-600 underline underline-offset-4 dark:text-brand-400';
 ---
 <aside
   hidden
@@ -27,20 +29,28 @@ const href = `${STORE_URL}/precios?utm_source=landing&utm_medium=offer&utm_campa
       : 'my-4 rounded-lg border border-brand-500/25 bg-brand-500/[0.08] px-4 py-3',
   ]}
 >
+  {variant === 'strip' ? (
+  <p class="m-0">
+    <strong>{storeOffer.name}:</strong> firma .p12 de 1 año a <strong>{usd(oneYear)}</strong> con IVA, hasta el {storeOffer.untilLabel}.
+    <a href={href} class={linkClass}>Ver precios</a>
+  </p>
+  ) : (
   <p class="m-0">
     <strong>{storeOffer.name}:</strong>
     firma electrónica .p12 de 1 año a <strong>{usd(oneYear)}</strong> (antes {usd(certificatePlans.oneYear.price)})
     y de 2 años a <strong>{usd(twoYears)}</strong> (antes {usd(certificatePlans.twoYears.price)}), con IVA.
     Hasta el {storeOffer.untilLabel}.
-    <a href={href} class="inline-flex min-h-11 items-center font-semibold text-brand-600 underline underline-offset-4 dark:text-brand-400 md:min-h-0">Ver todas las vigencias</a>
+    <a href={href} class={linkClass}>Ver todas las vigencias</a>
   </p>
+  )}
 </aside>
 <script is:inline>
   // Muestra la oferta solo dentro de sus fechas; fuera de ellas sigue oculta.
   (function () {
     var now = Date.now();
     document.querySelectorAll('[data-store-offer][hidden]').forEach(function (el) {
-      if (now < Date.parse(el.dataset.from) || now >= Date.parse(el.dataset.until)) return;
+      // Con una fecha ilegible la comparación da false y el aviso sigue oculto.
+      if (!(now >= Date.parse(el.dataset.from) && now < Date.parse(el.dataset.until))) return;
       el.hidden = false;
       document.documentElement.dataset.storeOfferActive = '';
     });

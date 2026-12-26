@@ -24,6 +24,8 @@ faq:
 
 > **¿Qué firma electrónica necesitas para renovar la licencia en línea?** Una firma electrónica **vigente, a tu nombre y en archivo `.p12` o `.pfx`**, emitida por una entidad de certificación acreditada. Es el requisito que publica [SIGELIC](https://sigelic.agenciatransporte.gob.ec), el portal de licencias de la Agencia Nacional de Tránsito (ANT).
 
+firmar.ec no es la ANT ni tramita licencias. Aquí explicamos el requisito de la firma; el trámite lo haces tú en el portal oficial.
+
 ## Qué debes tener listo
 
 Según el portal de la ANT, consultado el 25 de diciembre de 2026:
@@ -35,29 +37,31 @@ Según el portal de la ANT, consultado el 25 de diciembre de 2026:
 
 ## Los pasos en el portal
 
+Así los describe SIGELIC en su página de ingreso, consultada el 25 de diciembre de 2026:
+
 1. **Puntos y multas:** el sistema revisa tus puntos, multas y deudas pendientes.
 2. **Solicitud:** registras el trámite y recibes un código único (CUT).
-3. **Pago:** generas la orden de pago. La papeleta se sube en Documentos y habilita los pasos siguientes.
-4. **Documentos:** subes la papeleta y los demás archivos en PDF.
-5. **Foto:** de frente y con fondo blanco.
+3. **Pago:** generas la orden y pagas.
+4. **Documentos:** subes la papeleta de pago, que habilita los pasos siguientes, y los demás archivos en PDF.
+5. **Foto:** de frente y con fondo blanco. Según el Ministerio, también se puede usar la que ya consta en el sistema.
 6. **Examen teórico:** en línea, con supervisión por cámara.
 7. **Revisión:** un funcionario revisa y aprueba tu trámite.
 8. **Licencia y entrega:** recibes la licencia digital con código QR y retiras la física.
 
-Entra siempre por [ant.gob.ec](https://www.ant.gob.ec) o directamente por [sigelic.agenciatransporte.gob.ec](https://sigelic.agenciatransporte.gob.ec). La ANT advierte que nunca te pedirá por correo ni por teléfono tu contraseña ni la de tu firma electrónica.
+Entra siempre por [ant.gob.ec](https://www.ant.gob.ec) o directamente por [sigelic.agenciatransporte.gob.ec](https://sigelic.agenciatransporte.gob.ec). El aviso de privacidad del portal advierte que la ANT nunca te pedirá por correo ni por teléfono tu contraseña ni la de tu firma electrónica.
 
 ## ¿Ya está disponible en tu provincia?
 
-El Ministerio de Infraestructura y Tecnología anunció que el servicio empezaba el 18 de diciembre de 2026 en **Pichincha** y se extendería de forma progresiva al resto del país ([boletín 910](https://www.mit.gob.ec/el-gobierno-nacional-simplifica-la-renovacion-de-licencias-tramite-en-linea-y-documento-digital-en-data593/)). Antes de comprar una firma solo para este trámite, confirma en los canales de la ANT que ya puedes hacerlo en tu provincia y con tu tipo de licencia.
+El Ministerio de Infraestructura y Tecnología anunció que el servicio empezaba el 18 de diciembre de 2026 en **Pichincha** y se extendería de forma progresiva al resto del país ([boletín 910, del 16 de diciembre](https://www.mit.gob.ec/el-gobierno-nacional-simplifica-la-renovacion-de-licencias-tramite-en-linea-y-documento-digital-en-data593/)). Antes de comprar una firma solo para este trámite, confirma en los canales de la ANT que ya puedes hacerlo en tu provincia y con tu tipo de licencia.
 
 ## Si todavía no tienes firma electrónica
 
-1. **Elige el formato archivo.** El portal pide `.p12` o `.pfx`. Un certificado en token USB es otra modalidad.
+1. **Elige la firma en archivo.** El portal pide `.p12` o `.pfx`. Un certificado en token USB es otra modalidad.
 2. **Cómprala a tu nombre**, con los datos de tu cédula.
 3. **Escoge la vigencia pensando en otros usos.** Con el mismo archivo puedes [firmar documentos PDF](/firmar-documentos-en-linea/) y hacer otros trámites.
 
-En [tienda.firmar.ec](https://tienda.firmar.ec/precios?utm_source=landing&utm_medium=guia-licencia) vendemos certificados `.p12` emitidos por Uanataca · Namirial. La firma sí puedes comprarla desde el celular. También puedes ver [otros emisores](/comparativa-emisores-ecuador/) y [comparar precios](/precios/).
+En [tienda.firmar.ec](https://tienda.firmar.ec/precios?utm_source=landing&utm_medium=guia-licencia&utm_campaign=renovar-licencia-de-conducir-en-linea) vendemos certificados `.p12` emitidos por Uanataca · Namirial. La firma sí puedes comprarla desde el celular. También puedes ver [otros emisores](/comparativa-emisores-ecuador/) y [comparar precios](/precios/).
 
-## Si ya tienes una
+## Si ya tienes firma electrónica
 
 Comprueba que siga vigente y que recuerdes la contraseña antes de empezar. Puedes hacerlo gratis en [validar certificado](/validar-certificado/): muestra el titular, el emisor y la fecha de vencimiento, y el archivo no sale de tu navegador. Si ya venció, necesitas [un certificado nuevo](/renovar-certificado-firma-electronica/).

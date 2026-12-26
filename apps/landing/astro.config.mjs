@@ -64,6 +64,11 @@ for (const [key, pair] of Object.entries(ROUTE_MAP)) {
   const en = readDate(`./src/content/pages/en/${enStem}.md`);
   if (en) LASTMOD[stripSlash(pair.en)] = en;
 }
+// Páginas solo en español: no están en ROUTE_MAP porque no tienen pareja /en/.
+for (const slug of ['renovar-licencia-de-conducir-en-linea']) {
+  const date = readDate(`./src/content/pages/es/${slug}.md`);
+  if (date) LASTMOD[`/${slug}`] = date;
+}
 
 function remarkCertificatePrices() {
   return (tree, file) => {

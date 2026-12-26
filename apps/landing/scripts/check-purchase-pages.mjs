@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { test } from 'node:test';
+import { runInNewContext } from 'node:vm';
 
 const dist = new URL('../dist/', import.meta.url);
 const readOutput = (path) => readFile(new URL(path, dist), 'utf8');
@@ -88,6 +89,28 @@ test('the year-end offer ships hidden, dated and without replacing the regular p
   const precios = await readOutput('precios/index.html');
   const labels = [...precios.matchAll(/data-offer-label="([^"]+)"/g)].map(([, label]) => label);
   assert.deepEqual(labels, ['Comprar 1 año · $19.99', 'Comprar 2 años · $29.99']);
+});
+
+test('the offer script reveals the notice only between its dates', async () => {
+  const html = await readOutput('precios/index.html');
+  const script = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)]
+    .map(([, code]) => code)
+    .find((code) => code.includes('[data-store-offer][hidden]'));
+  assert.ok(script, 'offer script not found');
+  const [, from] = html.match(/data-from="([^"]+)"/);
+  const [, until] = html.match(/data-until="([^"]+)"/);
+  const isShown = (now, dates = { from, until }) => {
+    const notice = { hidden: true, dataset: dates };
+    const FakeDate = { now: () => Date.parse(now), parse: Date.parse };
+    const document = { querySelectorAll: () => [notice], documentElement: { dataset: {} } };
+    runInNewContext(script, { document, Date: FakeDate });
+    return !notice.hidden;
+  };
+  assert.equal(isShown('2026-12-24T23:59:59-05:00'), false);
+  assert.equal(isShown('2026-12-25T00:00:00-05:00'), true);
+  assert.equal(isShown('2026-12-31T23:59:59-05:00'), true);
+  assert.equal(isShown('2027-01-01T00:00:00-05:00'), false);
+  assert.equal(isShown('2026-12-26T00:00:00-05:00', { from: 'x', until: 'x' }), false);
 });
 
 test('llms.txt publishes the dated store prices and landing URL', async () => {
