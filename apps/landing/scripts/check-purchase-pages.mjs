@@ -77,7 +77,7 @@ test('/precios/ offers three distinct checkouts below the heading and a catalogu
 });
 
 test('the year-end offer ships hidden, dated and without replacing the regular prices', async () => {
-  for (const file of ['index.html', 'precios/index.html', 'renovar-licencia-de-conducir-en-linea/index.html']) {
+  for (const file of ['index.html', 'precios/index.html', 'renovar-licencia-de-conducir-en-linea/index.html', 'tramites-con-firma-electronica-ecuador/index.html']) {
     const html = await readOutput(file);
     const offers = html.match(/<aside\b[^>]*data-store-offer[^>]*>/g) ?? [];
     assert.equal(offers.length, 1, file);

@@ -8,6 +8,7 @@ h1: "Cómo obtener un certificado de firma electrónica en Ecuador"
 breadcrumbs:
   - { name: "Cómo obtener un certificado", url: "https://firmar.ec/como-obtener-certificado-firma-electronica/" }
 related:
+  - { title: "Trámites que piden firma electrónica", href: "/tramites-con-firma-electronica-ecuador/" }
   - { title: "Cómo firmar un PDF", href: "/como-firmar-pdf/" }
   - { title: "Comparativa de emisores (ECIs)", href: "/comparativa-emisores-ecuador/" }
   - { title: "Firma electrónica para empresas", href: "/firma-electronica-para-empresas/" }

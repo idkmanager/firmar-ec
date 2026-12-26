@@ -1,0 +1,28 @@
+---
+import { getEntry, render } from 'astro:content';
+import StoreOffer from '../components/StoreOffer.astro';
+import ArticleSeo from '../layouts/ArticleSeo.astro';
+
+const entry = await getEntry('pages', 'es/tramites-con-firma-electronica-ecuador');
+if (!entry) throw new Error('Missing content/pages/es/tramites-con-firma-electronica-ecuador.md');
+const { Content } = await render(entry);
+const data = entry.data;
+
+// Solo en español: son trámites ecuatorianos y no hay versión /en/, así que la
+// ruta no está en ROUTE_MAP y la página sale sin hreflang.
+const articleProps = {
+  title: data.title,
+  description: data.description,
+  routeKey: 'tramites-con-firma-electronica-ecuador',
+  h1: data.h1 ?? data.title,
+  datePublished: data.datePublished,
+  ...(data.dateModified !== undefined ? { dateModified: data.dateModified } : {}),
+  breadcrumbs: data.breadcrumbs,
+  related: data.related,
+  faq: data.faq,
+};
+---
+<ArticleSeo {...articleProps}>
+  <Content />
+  <StoreOffer />
+</ArticleSeo>
