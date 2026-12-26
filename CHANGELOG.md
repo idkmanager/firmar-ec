@@ -1,3 +1,8 @@
+## Landing 0.7.21 — 2026-12-25
+
+- La guía de la licencia enlaza a la página de compra y a dos guías nuevas de tienda.firmar.ec.
+- Oferta: enlace del aviso con 44 px de alto en celular y prueba de que la nota junto a la tabla sale oculta y con la misma fecha.
+
 ## Landing 0.7.20 — 2026-12-25
 
 - Guía nueva `/renovar-licencia-de-conducir-en-linea/`: qué firma electrónica pide el portal de la ANT, qué tener listo y los pasos, con fuentes oficiales. Enlazada desde precios, renovar y obtener certificado, qué es la firma electrónica, validar certificado y `llms.txt`.

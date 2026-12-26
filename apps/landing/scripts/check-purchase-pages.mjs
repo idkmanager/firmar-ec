@@ -87,6 +87,12 @@ test('the year-end offer ships hidden, dated and without replacing the regular p
     assert.match(offers[0], /data-until="2027-01-01T00:00:00-05:00"/, file);
   }
   const precios = await readOutput('precios/index.html');
+  const note = precios.match(/<p\b[^>]*data-store-offer-note[^>]*>[\s\S]*?<\/p>/)?.[0] ?? '';
+  const notice = precios.match(/<aside\b[^>]*data-store-offer[\s\S]*?<\/aside>/)?.[0] ?? '';
+  assert.match(note, /^<p hidden/, 'the note next to the table must ship hidden');
+  // La nota repite a mano la fecha del aviso: si una cambia, la otra también.
+  const [untilLabel] = notice.match(/jueves \d+ de \S+ de \d{4}/) ?? [];
+  assert.ok(untilLabel && note.includes(untilLabel), 'note and notice must announce the same end date');
   const labels = [...precios.matchAll(/data-offer-label="([^"]+)"/g)].map(([, label]) => label);
   assert.deepEqual(labels, ['Comprar 1 año · $19.99', 'Comprar 2 años · $29.99']);
 });

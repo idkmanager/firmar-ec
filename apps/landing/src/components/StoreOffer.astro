@@ -14,7 +14,7 @@ const { oneYear, twoYears } = storeOffer.prices;
 const origin = encodeURIComponent(storeCampaign(Astro.url.pathname));
 const href = `${STORE_URL}/precios?utm_source=landing&utm_medium=offer&utm_campaign=oferta-fin-de-anio&utm_content=${origin}`;
 const linkClass =
-  'inline-block py-1 font-semibold text-brand-600 underline underline-offset-4 dark:text-brand-400';
+  'inline-flex min-h-11 items-center font-semibold md:min-h-0 text-brand-600 underline underline-offset-4 dark:text-brand-400';
 ---
 <aside
   hidden

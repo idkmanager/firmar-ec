@@ -60,7 +60,7 @@ El Ministerio de Infraestructura y Tecnología anunció que el servicio empezaba
 2. **Cómprala a tu nombre**, con los datos de tu cédula.
 3. **Escoge la vigencia pensando en otros usos.** Con el mismo archivo puedes [firmar documentos PDF](/firmar-documentos-en-linea/) y hacer otros trámites.
 
-En [tienda.firmar.ec](https://tienda.firmar.ec/precios?utm_source=landing&utm_medium=guia-licencia&utm_campaign=renovar-licencia-de-conducir-en-linea) vendemos certificados `.p12` emitidos por Uanataca · Namirial. La firma sí puedes comprarla desde el celular. También puedes ver [otros emisores](/comparativa-emisores-ecuador/) y [comparar precios](/precios/).
+En nuestra tienda vendemos certificados `.p12` emitidos por Uanataca · Namirial: mira [la firma electrónica para renovar la licencia](https://tienda.firmar.ec/firma-electronica-para-renovar-licencia-de-conducir?utm_source=landing&utm_medium=guia-licencia&utm_campaign=renovar-licencia-de-conducir-en-linea), [qué requisitos te piden](https://tienda.firmar.ec/requisitos-firma-electronica-persona-natural?utm_source=landing&utm_medium=guia-licencia&utm_campaign=renovar-licencia-de-conducir-en-linea) y [qué vigencia elegir](https://tienda.firmar.ec/que-vigencia-firma-electronica-elegir?utm_source=landing&utm_medium=guia-licencia&utm_campaign=renovar-licencia-de-conducir-en-linea). La firma sí puedes comprarla desde el celular. También puedes ver [otros emisores](/comparativa-emisores-ecuador/) y [comparar precios](/precios/).
 
 ## Si ya tienes firma electrónica
 
