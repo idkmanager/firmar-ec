@@ -1,3 +1,7 @@
+## Landing 0.7.23 — sin publicar
+
+- `/precios/`: la primera frase ya da el precio de uno y dos años (antes empezaba con «depende»), y una tabla nueva dice qué firma pedir según el uso. Tarifa de ICERT-EC consultada de nuevo el 26/12/2026. Sin cambios de título, descripción, H1 ni precios.
+
 ## Landing 0.7.22 — 2026-12-26
 
 - Página nueva `/tramites-con-firma-electronica-ecuador/`: once trámites, en cuáles la firma electrónica es obligatoria, en cuáles solo para hacerlos en línea y qué alternativa hay, con la fuente oficial de cada uno (consultadas el 26/12/2026). Enlazada desde seis guías y `llms.txt`.
