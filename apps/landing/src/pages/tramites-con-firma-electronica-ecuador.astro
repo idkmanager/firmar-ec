@@ -23,6 +23,16 @@ const articleProps = {
 };
 ---
 <ArticleSeo {...articleProps}>
-  <Content />
+  <div class="procedures-guide">
+    <Content />
+  </div>
   <StoreOffer />
 </ArticleSeo>
+
+<style is:global>
+  /* La tabla de tres columnas no cabía en 390 px. */
+  @media (max-width: 640px) {
+    .procedures-guide table { font-size: 0.875rem; }
+    .procedures-guide :is(th, td) { padding-inline: 0.375rem; hyphens: auto; }
+  }
+</style>

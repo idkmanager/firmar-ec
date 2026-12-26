@@ -30,9 +30,9 @@ Revisamos la fuente oficial de cada trámite el 26 de diciembre de 2026. firmar.
 
 | Trámite | ¿Piden firma electrónica? | Si no tienes firma |
 |---|---|---|
-| [Comprobantes electrónicos del SRI](#facturas-y-comprobantes-electrónicos-del-sri) | Siempre | Sin ella no puedes emitirlos electrónicamente |
-| [Registro en ECUAPASS](#registro-de-importador-o-exportador-en-ecuapass) | Siempre | Sin ella no puedes registrarte |
-| [Ofertas en compras públicas](#ofertas-en-compras-públicas) | Sí, con excepciones | Solo en los procedimientos exceptuados |
+| [Comprobantes electrónicos del SRI](#facturas-y-comprobantes-electrónicos-del-sri) | Siempre | No hay alternativa |
+| [Registro en ECUAPASS](#registro-de-importador-o-exportador-en-ecuapass) | Siempre | No hay alternativa |
+| [Ofertas en compras públicas](#ofertas-en-compras-públicas) | Sí, con excepciones | A mano, solo en la feria inclusiva |
 | [Licencia de conducir](#renovar-la-licencia-de-conducir) | Para hacerlo en línea | En una agencia de la ANT |
 | [Clave del SRI en línea](#clave-del-sri-en-línea) | Para obtenerla en línea | En una agencia del SRI |
 | [Clave de empleador del IESS](#clave-de-empleador-del-iess) | Para pedirla en línea | En persona, con turno |
@@ -92,13 +92,15 @@ Fuente: [IESS en gob.ec](https://www.gob.ec/iess/tramites/entrega-clave-empleado
 
 La Superintendencia de Compañías ofrece tres vías: electrónica, semielectrónica y física. En las dos primeras **todos los que participan** necesitan firma electrónica, tanto accionistas como representantes, y tiene que ser **en archivo: no se acepta token**. En la vía física se firma a mano.
 
-Como la compañía todavía no existe, lo lógico es que cada persona firme con su certificado de persona natural. El de representante legal se saca después, cuando ya hay RUC y nombramiento.
+Como la compañía todavía no existe, lo lógico es que cada persona firme con su certificado de persona natural. El de representante legal se saca después, cuando ya hay RUC y nombramiento. Si uno de los accionistas es otra compañía, pregunta a la Superintendencia qué certificado debe usar quien firma por ella.
 
 Fuente: [Superintendencia de Compañías en gob.ec](https://www.gob.ec/scvs/tramites/constitucion-sociedades-acciones-simplificadas), actualizada el 15 de enero de 2024.
 
 ### Inscribir un nombramiento en el Registro Mercantil
 
 Para el trámite en línea debes contar con firma electrónica, porque con ella firmas la solicitud. El nombramiento que adjuntas puede llevar firmas originales o electrónicas. También puedes presentarlo en las oficinas del Registro Mercantil.
+
+El certificado de representante legal suele exigir el nombramiento ya inscrito. Antes de comprar uno para este trámite, pregunta al Registro Mercantil si puedes firmar con el de persona natural.
 
 Fuente: [DINARP en gob.ec](https://www.gob.ec/dinarp/tramites/inscripcion-nombramientos), actualizada el 19 de septiembre de 2025.
 
