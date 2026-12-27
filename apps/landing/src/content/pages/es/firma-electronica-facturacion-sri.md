@@ -8,6 +8,7 @@ h1: "Firma electrónica para facturación del SRI: qué certificado y qué forma
 breadcrumbs:
   - { name: "Firma electrónica y SRI", url: "https://firmar.ec/firma-electronica-facturacion-sri/" }
 related:
+  - { title: "Trámites que piden firma electrónica", href: "/tramites-con-firma-electronica-ecuador/" }
   - { title: "Cómo obtener un certificado", href: "/como-obtener-certificado-firma-electronica/" }
   - { title: "Firma electrónica para empresas", href: "/firma-electronica-para-empresas/" }
   - { title: "¿Qué es PAdES?", href: "/que-es-firma-pades/" }

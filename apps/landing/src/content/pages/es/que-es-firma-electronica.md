@@ -8,6 +8,7 @@ h1: "Qué es la firma electrónica"
 breadcrumbs:
   - { name: "Qué es la firma electrónica", url: "https://firmar.ec/que-es-firma-electronica/" }
 related:
+  - { title: "Trámites que piden firma electrónica", href: "/tramites-con-firma-electronica-ecuador/" }
   - { title: "Firma electrónica vs firma digital: cuál es la diferencia", href: "/firma-electronica-vs-firma-digital/" }
   - { title: "Firma electrónica en Ecuador: marco legal", href: "/firma-electronica-ecuador/" }
   - { title: "ECIs autorizadas por ARCOTEL", href: "/comparativa-emisores-ecuador/" }

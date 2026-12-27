@@ -55,7 +55,7 @@ This matters when signing:
 ## How to choose your ECI
 
 - **SRI invoices**: any ECI that issues `.p12`. Most popular among Ecuadorian accountants: Security Data, UANATACA, Eclipsoft, BCE.
-- **Quipux (public sector)**: USB token usually required. Best fit: public ECIs (BCE, Civil Registry, ICERT-EC).
+- **Quipux (public sector)**: citizen accounts accept a file or a USB token from any ARCOTEL-authorized issuer. If you work at a public institution, ask which type it uses.
 - **Sign from mobile / web**: any ECI that issues `.p12` directly (Security Data, UANATACA, ANF AC, ArgosData, Eclipsoft, Datil).
 - **Cloud signature** (no `.p12` file to manage): UANATACA, ANF AC, Lazzate.
 - **Get it fastest**: ECIs with remote video identification (ArgosData, UANATACA, Datil, ANF AC) — issuance in 24–72 business hours.

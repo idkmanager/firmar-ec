@@ -7,6 +7,7 @@ h1: "Renovar la licencia de conducir en línea: qué firma electrónica necesita
 breadcrumbs:
   - { name: "Renovar la licencia en línea", url: "https://firmar.ec/renovar-licencia-de-conducir-en-linea/" }
 related:
+  - { title: "Trámites que piden firma electrónica", href: "/tramites-con-firma-electronica-ecuador/" }
   - { title: "Cómo obtener un certificado de firma electrónica", href: "/como-obtener-certificado-firma-electronica/" }
   - { title: "Cuánto cuesta una firma electrónica en Ecuador", href: "/precios/" }
   - { title: "Validar un certificado .p12", href: "/validar-certificado/" }

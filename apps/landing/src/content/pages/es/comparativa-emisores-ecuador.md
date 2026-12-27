@@ -65,13 +65,13 @@ No todas las ECIs sirven para todos los casos. Esta es la guía honesta:
 
 ### Si firmas comprobantes del **SRI** (facturas electrónicas, retenciones)
 
-Cualquier ECI sirve **mientras emita el certificado en formato `.p12`** y tu sistema contable (Odoo, sistemas privados) lo acepte. Las más usadas por contadores ecuatorianos: **Security Data, UANATACA, Eclipsoft, BCE.**
+Cualquier ECI sirve **mientras emita el certificado en formato `.p12`** y tu sistema contable (Odoo, sistemas privados) lo acepte. Confirma antes de pagar que el certificado sirve para facturar con tu RUC: algunos, como el de 7 días de nuestra tienda, se emiten sin RUC y no sirven para eso. Las más usadas por contadores ecuatorianos: **Security Data, UANATACA, Eclipsoft, BCE.**
 
 > **¿Vas a facturar electrónicamente?** Con tu firma `.p12` puedes emitir facturas del SRI desde [3tap](https://3tap.ec/). Guía: [firma electrónica para facturar](https://3tap.ec/firma-electronica-para-facturar/).
 
 ### Si firmas en **Quipux** (sector público)
 
-Necesitas **token USB físico** en muchos casos. Las ECIs públicas (**BCE, Registro Civil, ICERT-EC**) son la opción más segura porque el token es compatible nativamente con FirmaEC del MINTEL.
+Para enviar documentos desde tu cuenta de ciudadano sirve la firma **en archivo o en token**, de cualquier emisor autorizado por ARCOTEL ([requisitos oficiales](https://www.gob.ec/mit/tramites/habilitar-ciudadanos-elaboracion-envio-documentacion-firmada-electronicamente-traves-sistema-gestion-documental-quipux-0)). Si trabajas en una institución pública, pregunta antes qué tipo de firma usa.
 
 ### Si firmas desde **el celular o desde la web** (PWA)
 

@@ -7,6 +7,7 @@ h1: "Firma electrónica para empresas y SAS en Ecuador"
 breadcrumbs:
   - { name: "Firma electrónica para empresas", url: "https://firmar.ec/firma-electronica-para-empresas/" }
 related:
+  - { title: "Trámites que piden firma electrónica", href: "/tramites-con-firma-electronica-ecuador/" }
   - { title: "Cómo obtener un certificado", href: "/como-obtener-certificado-firma-electronica/" }
   - { title: "Precios por ECI", href: "/precios/" }
   - { title: "Comparativa de emisores", href: "/comparativa-emisores-ecuador/" }
