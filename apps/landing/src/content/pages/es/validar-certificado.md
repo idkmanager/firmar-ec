@@ -19,7 +19,7 @@ related:
 
 Lo dice tu propio archivo. Ábrelo en [Validar certificado](https://app.firmar.ec/#/validar-certificado) con su contraseña y busca la fecha *válido hasta*: ese día vence tu firma.
 
-- **Si todavía está vigente**, puedes seguir firmando hasta esa fecha. Renueva antes si tienes trámites o facturas pendientes.
+- **Si todavía está vigente**, puedes seguir firmando hasta esa fecha. Cuando quedan 30 días o menos, la app te dice cuántos faltan y cómo renovar.
 - **Si ya venció**, no la uses para documentos nuevos. Mira [cómo renovarla](/renovar-certificado-firma-electronica/).
 
 ## ¿Qué comprueba la validación?
