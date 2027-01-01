@@ -1,5 +1,11 @@
 # PWA changelog
 
+## 0.30.0 — sin publicar
+
+- «Validar certificado»: si la firma ya venció o le quedan 30 días o menos, dice cuántos y ofrece comprar la nueva en tienda.firmar.ec. Antes solo mostraba la fecha.
+- «Firmar»: con un certificado vencido, el error ofrecía un recordatorio de calendario; ahora lleva a comprar uno nuevo.
+- El aviso es el mismo que ya salía después de firmar, con enlaces medibles por pantalla (`validar_cert`, `firmar_cert_expired`, `firmar_expiry`).
+
 ## 0.29.3 — 2026-12-14
 
 - node-forge 1.4.1 y vite 6.4.4+ por parches de seguridad.

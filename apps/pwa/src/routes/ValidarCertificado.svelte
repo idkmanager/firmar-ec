@@ -17,6 +17,7 @@ import { getLang, t } from '../lib/i18n.svelte.ts';
 import { pingUsage } from '../lib/statsBeacon.ts';
 import { CertWorkerError, checkCertInWorker } from '../lib/workers/cert-bus.ts';
 import DropP12 from '../ui/firma/DropP12.svelte';
+import RenewNotice from '../ui/firma/RenewNotice.svelte';
 
 type Phase = 'idle' | 'running' | 'done' | 'error';
 
@@ -385,6 +386,8 @@ function revocationLabel(s: CertCheckResult['revocationStatus']): string {
           </dd>
         </dl>
       </div>
+
+      <RenewNotice validUntil={new Date(result.notAfter)} medium="validar_cert" />
 
       <div class="flex justify-center">
         <button
