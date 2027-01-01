@@ -1,6 +1,9 @@
 ## Landing 0.7.23 — sin publicar
 
-- `/precios/`: la primera frase ya da el precio de uno y dos años (antes empezaba con «depende»), y una tabla nueva dice qué firma pedir según el uso. Tarifa de ICERT-EC consultada de nuevo el 26/12/2026. Sin cambios de título, descripción, H1 ni precios.
+- `/precios/`: la primera frase ya da el precio de uno y dos años (antes empezaba con «depende»), y una tabla nueva dice qué firma pedir según el uso. Precios de la tienda y tarifa de ICERT-EC consultados de nuevo el 01/01/2027, sin cambios.
+- Títulos sin «2026»: `/precios/` dice qué firma te sirve (la descripción conserva los precios) y `/firma-electronica-ecuador/`, cómo obtenerla y usarla.
+- `/validar-certificado/`: título, descripción y una sección nueva responden «¿cuándo vence mi firma electrónica?».
+- Retirado del HTML el aviso de la oferta de fin de año (terminó el 31/12/2026): Google mostraba «Comprar 1 año · $19.99» en el resultado.
 
 ## Landing 0.7.22 — 2026-12-26
 

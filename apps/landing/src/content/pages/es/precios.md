@@ -1,5 +1,5 @@
 ---
-title: "¿Cuánto cuesta la firma electrónica en Ecuador? Precios 2026"
+title: "¿Cuánto cuesta la firma electrónica en Ecuador?"
 description: "Compara precios publicados de certificados de firma electrónica en Ecuador: archivo .p12, vigencia e IVA. Distingue el certificado de la herramienta para firmar."
 lang: es
 datePublished: "2026-05-29"
@@ -14,7 +14,7 @@ related:
   - { title: "Renovar la licencia de conducir en línea", href: "/renovar-licencia-de-conducir-en-linea/" }
 faq:
   - question: "¿Cuánto cuesta la firma electrónica en Ecuador?"
-    answer: "En archivo .p12 y con IVA, USD {{oneYear}} por un año en tienda.firmar.ec (Uanataca · Namirial). Por dos años, USD 27,60 en ICERT-EC, según su tarifa consultada el 26/12/2026, o USD {{twoYears}} en tienda.firmar.ec. Otros emisores tienen sus propios precios."
+    answer: "En archivo .p12 y con IVA, USD {{oneYear}} por un año en tienda.firmar.ec (Uanataca · Namirial). Por dos años, USD 27,60 en ICERT-EC, según su tarifa consultada el 01/01/2027, o USD {{twoYears}} en tienda.firmar.ec. Otros emisores tienen sus propios precios."
   - question: "¿Es gratis firmar un PDF si ya tengo el certificado?"
     answer: "Sí. Puedes utilizar la herramienta web de firmar.ec para firmar PDFs gratis con tu certificado .p12 o .pfx y su contraseña. La compra y renovación del certificado se pagan aparte al proveedor elegido."
   - question: "¿El precio de un certificado en archivo incluye un token USB?"
@@ -23,15 +23,13 @@ faq:
     answer: "Sí. tienda.firmar.ec comercializa certificados en archivo emitidos por Uanataca · Namirial. La herramienta web para firmar PDFs es independiente de esa compra y puede usarse con certificados compatibles adquiridos a otros proveedores."
 ---
 
-**En archivo `.p12` y con IVA, una firma electrónica cuesta USD {{oneYear}} por un año en nuestra tienda. Por dos años, USD 27,60 en ICERT-EC o USD {{twoYears}} en nuestra tienda.** Para firmar un solo documento, nuestra tienda tiene una de 7 días por USD {{sevenDays}}, que no sirve para facturar en el SRI. La tarifa de ICERT-EC se consultó el **26/12/2026**. Otros emisores tienen sus propios precios.
+**En archivo `.p12` y con IVA, una firma electrónica cuesta USD {{oneYear}} por un año en nuestra tienda. Por dos años, USD 27,60 en ICERT-EC o USD {{twoYears}} en nuestra tienda.** Para firmar un solo documento, nuestra tienda tiene una de 7 días por USD {{sevenDays}}, que no sirve para facturar en el SRI. La tarifa de ICERT-EC se consultó el **01/01/2027**. Otros emisores tienen sus propios precios.
 
 **Firmar un PDF en la herramienta web de firmar.ec es gratis.** Lo que compras a un proveedor es el certificado electrónico; después lo utilizas con un firmador compatible.
 
 ## Precios publicados de certificados en archivo
 
 La tabla compara la modalidad **archivo `.p12`**. Las vigencias son distintas: revisa la duración además del importe. No incluye tokens USB ni servicios de firma en la nube.
-
-<p hidden data-store-offer-note><strong>La tabla muestra el precio normal.</strong> Hasta el jueves 31 de diciembre de 2026, los certificados de 1 y 2 años de nuestra tienda están en oferta: verás el precio rebajado en los botones de arriba y al pagar.</p>
 
 | Proveedor y fuente | Vigencia | Precio con IVA |
 |---|---|---|

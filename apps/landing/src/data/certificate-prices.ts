@@ -1,6 +1,6 @@
 import type { Lang } from '../i18n/ui.ts';
 
-export const certificatePricesDate = '2026-12-09';
+export const certificatePricesDate = '2027-01-01';
 
 export const certificatePlans = {
   oneYear: {
