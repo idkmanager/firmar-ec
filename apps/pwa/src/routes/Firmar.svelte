@@ -78,6 +78,7 @@ import ExistingSignaturesPanel from '../ui/firma/ExistingSignaturesPanel.svelte'
 import ExpiryReminder from '../ui/firma/ExpiryReminder.svelte';
 import PdfPreview from '../ui/firma/PdfPreview.svelte';
 import PinInput from '../ui/firma/PinInput.svelte';
+import RenewNotice from '../ui/firma/RenewNotice.svelte';
 import SignSummary from '../ui/firma/SignSummary.svelte';
 import SimplePlacer from '../ui/firma/SimplePlacer.svelte';
 import WhatsAppSticky from '../ui/firma/WhatsAppSticky.svelte';
@@ -1136,7 +1137,11 @@ function bodyText(err: UiError): string {
           {/if}
           {#if uiError.signerValidUntil}
             <div class="mt-3">
-              <ExpiryReminder expiry={uiError.signerValidUntil} />
+              {#if uiError.code === 'cert_expired'}
+                <RenewNotice validUntil={uiError.signerValidUntil} medium="firmar_cert_expired" linkOnly />
+              {:else}
+                <ExpiryReminder expiry={uiError.signerValidUntil} />
+              {/if}
             </div>
           {/if}
         </div>

@@ -371,7 +371,7 @@ export const ui = {
       'Tu certificado usa un algoritmo deprecado (SHA-1 o RSA<2048) y no es seguro firmar con él. Renuévalo con tu ECI.',
     'firmar.error.cert_expired.title': 'Certificado expirado',
     'firmar.error.cert_expired.body':
-      'Tu certificado venció el {date}. Renuévalo con tu ECI antes de firmar.',
+      'Tu certificado venció el {date}. Necesitas uno nuevo para firmar.',
     'firmar.error.cert_not_yet_valid.title': 'Certificado no vigente',
     'firmar.error.cert_not_yet_valid.body':
       'Tu certificado no es válido todavía (entra en vigor el {date}).',
@@ -1220,7 +1220,7 @@ export const ui = {
       'Your certificate uses a deprecated algorithm (SHA-1 or RSA<2048) and is not safe to sign with. Renew it with your CA.',
     'firmar.error.cert_expired.title': 'Expired certificate',
     'firmar.error.cert_expired.body':
-      'Your certificate expired on {date}. Renew it with your CA before signing.',
+      'Your certificate expired on {date}. You need a new one to sign.',
     'firmar.error.cert_not_yet_valid.title': 'Certificate not yet valid',
     'firmar.error.cert_not_yet_valid.body':
       "Your certificate isn't valid yet (it activates on {date}).",
