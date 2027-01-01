@@ -1,17 +1,26 @@
 ---
-title: "Cómo validar tu certificado electrónico .p12 en Ecuador (gratis)"
-description: "Comprueba el titular, la vigencia y la entidad emisora (ACE) de tu certificado .p12/.pfx gratis, en tu navegador y sin que tu llave privada salga de tu dispositivo."
+title: "Valida tu certificado .p12 y mira cuándo vence tu firma"
+description: "Abre tu archivo .p12 o .pfx y mira hasta qué fecha sirve tu firma electrónica, a nombre de quién está y quién la emitió. Gratis, sin subir el archivo."
 lang: es
 datePublished: "2026-05-29"
-h1: "Cómo validar tu certificado electrónico .p12"
+dateModified: "2027-01-01"
+h1: "Valida tu certificado .p12 y mira cuándo vence"
 breadcrumbs:
   - { name: "Validar certificado", url: "https://firmar.ec/validar-certificado/" }
 related:
+  - { title: "Cómo renovar tu firma electrónica", href: "/renovar-certificado-firma-electronica/" }
   - { title: "Cómo verificar la firma de un PDF", href: "/verificar-firma-pdf/" }
   - { title: "Cómo firmar un PDF", href: "/como-firmar-pdf/" }
   - { title: "Cómo obtener un certificado", href: "/como-obtener-certificado-firma-electronica/" }
   - { title: "Renovar la licencia de conducir en línea", href: "/renovar-licencia-de-conducir-en-linea/" }
 ---
+
+## ¿Cuándo vence mi firma electrónica?
+
+Lo dice tu propio archivo. Ábrelo en [Validar certificado](https://app.firmar.ec/#/validar-certificado) con su contraseña y busca la fecha *válido hasta*: ese día vence tu firma.
+
+- **Si todavía está vigente**, puedes seguir firmando hasta esa fecha. Cuando quedan 30 días o menos, la app te dice cuántos faltan y cómo renovar.
+- **Si ya venció**, no la uses para documentos nuevos. Mira [cómo renovarla](/renovar-certificado-firma-electronica/).
 
 ## ¿Qué comprueba la validación?
 

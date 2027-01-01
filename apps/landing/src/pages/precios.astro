@@ -13,14 +13,13 @@ const entry = await getEntry('pages', 'es/precios');
 if (!entry) throw new Error('Missing content/pages/es/precios.md');
 const { Content } = await render(entry);
 const data = entry.data;
-const year = certificatePricesDate.slice(0, 4);
 const oneYearPrice = certificatePlans.oneYear.price.toFixed(2);
 const twoYearsPrice = certificatePlans.twoYears.price.toFixed(2);
 const sevenDaysPrice = certificatePlans.sevenDays.price.toFixed(2);
 
 const articleProps = {
-  title: `Firma electrónica Ecuador: $${oneYearPrice} al año con IVA (${year})`,
-  description: `Certificado .p12 con IVA: 1 año $${oneYearPrice}, 2 años $${twoYearsPrice} y 7 días $${sevenDaysPrice} (no sirve para el SRI). Compara emisores y compra en línea.`,
+  title: 'Precio de firma electrónica en Ecuador y cuál te sirve',
+  description: `Certificado .p12 con IVA: 1 año $${oneYearPrice}, 2 años $${twoYearsPrice} o 7 días $${sevenDaysPrice}. Mira cuál sirve para facturar, para trámites o para tu empresa, y compra en línea.`,
   routeKey: 'precios',
   h1: data.h1 ?? data.title,
   datePublished: data.datePublished,
@@ -36,13 +35,5 @@ const articleProps = {
 <ArticleSeo {...articleProps}>
   <CertificatePurchase slot="after-title" />
   <Content />
-  <script is:inline>
-    // Explica junto a la tabla por qué los botones enseñan otro precio (ver StoreOffer.astro).
-    if ('storeOfferActive' in document.documentElement.dataset) {
-      document.querySelectorAll('[data-store-offer-note]').forEach(function (p) {
-        p.hidden = false;
-      });
-    }
-  </script>
   <ArticleStoreCta topic="pricing" position="tool" />
 </ArticleSeo>

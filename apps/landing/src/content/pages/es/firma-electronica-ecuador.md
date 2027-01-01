@@ -1,5 +1,5 @@
 ---
-title: "Firma electrónica en Ecuador: guía completa 2026"
+title: "Firma electrónica en Ecuador: cómo obtenerla y usarla"
 description: "Cómo funciona la firma electrónica en Ecuador: marco legal LCE, ECIs acreditadas por ARCOTEL, validez ante SRI/banco/notario y dónde firmar gratis."
 lang: es
 datePublished: "2026-05-08"

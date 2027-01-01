@@ -1,6 +1,5 @@
 ---
 import { getEntry, render } from 'astro:content';
-import StoreOffer from '../components/StoreOffer.astro';
 import ArticleSeo from '../layouts/ArticleSeo.astro';
 
 const entry = await getEntry('pages', 'es/tramites-con-firma-electronica-ecuador');
@@ -26,7 +25,6 @@ const articleProps = {
   <div class="procedures-guide">
     <Content />
   </div>
-  <StoreOffer />
 </ArticleSeo>
 
 <style is:global>

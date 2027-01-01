@@ -1,5 +1,5 @@
 ---
-title: "¿Cuánto cuesta la firma electrónica en Ecuador? Precios 2026"
+title: "¿Cuánto cuesta la firma electrónica en Ecuador?"
 description: "Compara precios publicados de certificados de firma electrónica en Ecuador: archivo .p12, vigencia e IVA. Distingue el certificado de la herramienta para firmar."
 lang: es
 datePublished: "2026-05-29"
@@ -13,8 +13,8 @@ related:
   - { title: "Firmar con Security Data", href: "/como-firmar-con-certificado-security-data/" }
   - { title: "Renovar la licencia de conducir en línea", href: "/renovar-licencia-de-conducir-en-linea/" }
 faq:
-  - question: "¿Cuánto cuesta la firma electrónica en Ecuador en 2026?"
-    answer: "Depende del proveedor, la vigencia y la modalidad. Como referencias consultadas el 15/12/2026, el certificado en archivo de ICERT-EC cuesta USD 27,60 por dos años y el de Uanataca · Namirial vendido en tienda.firmar.ec cuesta USD {{oneYear}} por un año. Ambos precios incluyen IVA. No son una tarifa única para todo el mercado."
+  - question: "¿Cuánto cuesta la firma electrónica en Ecuador?"
+    answer: "En archivo .p12 y con IVA, USD {{oneYear}} por un año en tienda.firmar.ec (Uanataca · Namirial). Por dos años, USD 27,60 en ICERT-EC, según su tarifa consultada el 01/01/2027, o USD {{twoYears}} en tienda.firmar.ec. Otros emisores tienen sus propios precios."
   - question: "¿Es gratis firmar un PDF si ya tengo el certificado?"
     answer: "Sí. Puedes utilizar la herramienta web de firmar.ec para firmar PDFs gratis con tu certificado .p12 o .pfx y su contraseña. La compra y renovación del certificado se pagan aparte al proveedor elegido."
   - question: "¿El precio de un certificado en archivo incluye un token USB?"
@@ -23,15 +23,13 @@ faq:
     answer: "Sí. tienda.firmar.ec comercializa certificados en archivo emitidos por Uanataca · Namirial. La herramienta web para firmar PDFs es independiente de esa compra y puede usarse con certificados compatibles adquiridos a otros proveedores."
 ---
 
-**El precio de una firma electrónica en Ecuador depende del emisor, la vigencia y el formato del certificado.** Como referencias con fuente publicada, **ICERT-EC ofrece el archivo `.p12` por USD 27,60 para dos años**, mientras que **tienda.firmar.ec publica USD {{oneYear}} por un año** para el certificado de Uanataca · Namirial. Ambos importes incluyen IVA y fueron consultados el **15/12/2026**.
+**En archivo `.p12` y con IVA, una firma electrónica cuesta USD {{oneYear}} por un año en nuestra tienda. Por dos años, USD 27,60 en ICERT-EC o USD {{twoYears}} en nuestra tienda.** Para firmar un solo documento, nuestra tienda tiene una de 7 días por USD {{sevenDays}}, que no sirve para facturar en el SRI. La tarifa de ICERT-EC se consultó el **01/01/2027**. Otros emisores tienen sus propios precios.
 
 **Firmar un PDF en la herramienta web de firmar.ec es gratis.** Lo que compras a un proveedor es el certificado electrónico; después lo utilizas con un firmador compatible.
 
 ## Precios publicados de certificados en archivo
 
 La tabla compara la modalidad **archivo `.p12`**. Las vigencias son distintas: revisa la duración además del importe. No incluye tokens USB ni servicios de firma en la nube.
-
-<p hidden data-store-offer-note><strong>La tabla muestra el precio normal.</strong> Hasta el jueves 31 de diciembre de 2026, los certificados de 1 y 2 años de nuestra tienda están en oferta: verás el precio rebajado en los botones de arriba y al pagar.</p>
 
 | Proveedor y fuente | Vigencia | Precio con IVA |
 |---|---|---|
@@ -44,6 +42,18 @@ La tabla compara la modalidad **archivo `.p12`**. Las vigencias son distintas: r
 **Fecha de consulta: {{pricesDate}} (tienda.firmar.ec).** Las tarifas y promociones pueden cambiar. Verifica el importe final y la modalidad en el canal del proveedor antes de pagar. Para Security Data, su página indica «Todos los precios incluyen IVA»; consulta el valor que corresponda al perfil y la vigencia seleccionados.
 
 **Transparencia comercial:** [tienda.firmar.ec](https://tienda.firmar.ec/precios?utm_source=landing&utm_medium=precios-disclaimer) forma parte de nuestro servicio y comercializa certificados de Uanataca · Namirial. Esta selección no cubre todo el mercado ni establece cuál es el proveedor más barato. Puedes consultar otros emisores en la [comparativa de entidades de certificación](/comparativa-emisores-ecuador/).
+
+## ¿Qué firma necesitas según el uso?
+
+| Para qué la quieres | Qué pedir |
+|---|---|
+| Trámites a tu nombre, como [renovar la licencia en línea](/renovar-licencia-de-conducir-en-linea/) | Persona natural, en archivo |
+| Facturar con tu RUC personal | Persona natural, con tu RUC registrado |
+| Firmar o facturar por una compañía ya constituida, con tu nombramiento inscrito | [Representante legal](/firma-electronica-para-empresas/) |
+| Firmar en tu cargo, sin representar a la compañía | [Miembro de empresa](/firma-electronica-para-empresas/) |
+| Firmar un solo PDF a título personal | Persona natural de 7 días. Se emite sin RUC: no sirve para facturar en el SRI ni para firmar por una compañía |
+
+¿No sabes si tu trámite la pide? Mira los [trámites que piden firma electrónica](/tramites-con-firma-electronica-ecuador/) y qué hacer si no tienes una. Antes de comprar, confirma con la ANT que la renovación en línea ya funciona en tu provincia y para tu tipo de licencia. Para ECUAPASS, pregunta a la Aduana qué emisores y qué formato acepta.
 
 ## ¿Cómo comparar dos ofertas de firma electrónica?
 
